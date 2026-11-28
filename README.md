@@ -298,3 +298,16 @@ cd sextic-unit-probe-counts
 sha256sum -c SHA256SUMS
 python3 -I -B -S verify.py
 ~~~
+
+## Degree-ten unit probes at precision 25
+
+The [degree-ten examples](degree-ten-unit-probes/README.md) replay certificates
+over the same real quadratic base. The one-prime and two-prime tests have
+unit determinants modulo 25. The scripts also check the exact vertical norm
+identity and the local unit norm obstruction, respectively.
+
+```sh
+cd degree-ten-unit-probes
+sha256sum -c SHA256SUMS
+python3 -I -B -S verify.py
+```

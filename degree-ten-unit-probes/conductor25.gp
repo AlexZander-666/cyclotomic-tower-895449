@@ -1,0 +1,11 @@
+default(nbthreads,1);
+default(realprecision,100);
+setrand(1);
+c(n)={if(n==0,return(2));if(n==1,return(x));x*c(n-1)-c(n-2);};
+P=c(10)+c(5)+1;
+B=bnfinit(P,1);
+C=bnfcertify(B);
+if(C!=1 || B.no!=1,error("degree-ten certified class number differs"));
+print("PARI|",version());
+print("REAL_FIELD|",[vector(11,i,polcoef(P,i-1)), poldegree(P), B.nf.disc, B.no, B.cyc,C]);
+quit;
