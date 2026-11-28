@@ -351,3 +351,16 @@ cd one-prime-norm-support
 sha256sum -c SHA256SUMS
 python3 -I -B -S verify.py --gp gp
 ~~~
+
+## Squarefree denominator with two simple poles
+
+The [squarefree-pole certificate](squarefree-norm-poles/README.md) compares
+the earlier denominator 961 with a new element of denominator 31 and
+the same unit norm. All twelve possible one-pole divisors at the new
+denominator are excluded by certified ideal-class computations.
+
+~~~sh
+cd squarefree-norm-poles
+sha256sum -c SHA256SUMS
+python3 -I -B -S verify.py --gp gp
+~~~
