@@ -138,3 +138,11 @@ The [sextic generator supplement](sextic-generator/README.md) verifies a generat
 ```sh
 python3 -I -B -S sextic-generator/verify.py --output "$(mktemp -d)"
 ```
+
+## Explicit fourth-layer generators for all 81 sextic classes (v1.11.0)
+
+The [sextic fourth-layer supplement](sextic-fourth/README.md) verifies a degree-162 generator of $g_1^3g_2$ by two ninth-power unit traces and a third-power shortcut. Together with the earlier generators, it gives the entire 81-class kernel and checks each standard ideal correction in the original sextic basis.
+
+```sh
+python3 -I -B -S sextic-fourth/verify.py --output "$(mktemp -d)"
+```
