@@ -325,3 +325,16 @@ cd split-cube-conductors
 sha256sum -c SHA256SUMS
 python3 -I -B -S verify.py
 ~~~
+
+## A norm of minimum integer denominator 17
+
+The [conductor-79 norm witness](norm-witness-17/README.md) replays the exact
+unit norm, the oriented simple divisor above 17 and every smaller splitting
+test. It includes the short ideal input needed for the integer-denominator
+lower bound.
+
+~~~sh
+cd norm-witness-17
+sha256sum -c SHA256SUMS
+python3 -I -B -S verify.py /path/to/new-witness.json
+~~~

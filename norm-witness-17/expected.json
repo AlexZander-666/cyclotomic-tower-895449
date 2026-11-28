@@ -1,0 +1,160 @@
+{
+  "absolute_norm_numerator": -24137569,
+  "basis_discriminant": 19942441472,
+  "coefficient_basis": "a+b*r, r^2=2, ascending t degree",
+  "conductor": 79,
+  "cyclotomic_orientation_difference_constant": 9,
+  "denominator": 17,
+  "exit_code": 0,
+  "hensel_mod289_and_valuation_rows": [
+    {
+      "numerator_mod_289": 204,
+      "numerator_valuation": 1,
+      "r": 6,
+      "r_lift": 244,
+      "t": 1,
+      "t_lift": 222
+    },
+    {
+      "numerator_mod_289": 127,
+      "numerator_valuation": 0,
+      "r": 6,
+      "r_lift": 244,
+      "t": 4,
+      "t_lift": 225
+    },
+    {
+      "numerator_mod_289": 0,
+      "numerator_valuation": 2,
+      "r": 6,
+      "r_lift": 244,
+      "t": 11,
+      "t_lift": 130
+    },
+    {
+      "numerator_mod_289": 204,
+      "numerator_valuation": 1,
+      "r": 11,
+      "r_lift": 45,
+      "t": 1,
+      "t_lift": 222
+    },
+    {
+      "numerator_mod_289": 170,
+      "numerator_valuation": 1,
+      "r": 11,
+      "r_lift": 45,
+      "t": 4,
+      "t_lift": 225
+    },
+    {
+      "numerator_mod_289": 204,
+      "numerator_valuation": 1,
+      "r": 11,
+      "r_lift": 45,
+      "t": 11,
+      "t_lift": 130
+    }
+  ],
+  "minimum_full_split_q": 17,
+  "nonprincipal_control": {
+    "bottom_generator": [
+      5,
+      2
+    ],
+    "bottom_generator_norm": 17,
+    "power_26": 55,
+    "ramified_residue": 23
+  },
+  "numerator_coordinates": [
+    [
+      23,
+      35
+    ],
+    [
+      -5,
+      -15
+    ],
+    [
+      -1,
+      -3
+    ]
+  ],
+  "polynomial_t": [
+    41,
+    -26,
+    1,
+    1
+  ],
+  "prime_support": {
+    "P": [
+      6,
+      11
+    ],
+    "sigmaP": [
+      6,
+      4
+    ]
+  },
+  "q": 17,
+  "relative_norm": [
+    1,
+    1
+  ],
+  "sigma2_t": [
+    16,
+    -4,
+    -1
+  ],
+  "sigma_cyclotomic_exponent": 40,
+  "sigma_t": [
+    -17,
+    3,
+    1
+  ],
+  "split_prime_screen": [
+    {
+      "cubic_euler_value_mod79": 23,
+      "q": 2,
+      "quadratic_euler_symbol": null,
+      "splits_completely": false
+    },
+    {
+      "cubic_euler_value_mod79": 23,
+      "q": 3,
+      "quadratic_euler_symbol": 2,
+      "splits_completely": false
+    },
+    {
+      "cubic_euler_value_mod79": 55,
+      "q": 5,
+      "quadratic_euler_symbol": 4,
+      "splits_completely": false
+    },
+    {
+      "cubic_euler_value_mod79": 55,
+      "q": 7,
+      "quadratic_euler_symbol": 1,
+      "splits_completely": false
+    },
+    {
+      "cubic_euler_value_mod79": 55,
+      "q": 11,
+      "quadratic_euler_symbol": 10,
+      "splits_completely": false
+    },
+    {
+      "cubic_euler_value_mod79": 23,
+      "q": 13,
+      "quadratic_euler_symbol": 12,
+      "splits_completely": false
+    },
+    {
+      "cubic_euler_value_mod79": 1,
+      "q": 17,
+      "quadratic_euler_symbol": 1,
+      "splits_completely": true
+    }
+  ],
+  "status": "DIRECTED_SIMPLE_DIVISOR_AND_EXACT_NORM_VERIFIED"
+}
