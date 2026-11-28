@@ -1,0 +1,75 @@
+{
+  "s7_actual_generator_shifts": {
+    "initial_layer": 0,
+    "final_layer": 2,
+    "dimensions_of_new_parts": [
+      0,
+      2,
+      8
+    ],
+    "generator_shifts": [
+      0,
+      2,
+      2
+    ],
+    "compatible_sequences": 256,
+    "nonzero_sequences": 255,
+    "nonzero_repaired_sequences_using_negative_exponents": 255,
+    "nonzero_sequences_whose_zero_one_words_fail_exact_projection": 255,
+    "top_class_one_integers": [
+      [
+        0
+      ],
+      [
+        -2,
+        1,
+        1
+      ],
+      [
+        -4,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ]
+  },
+  "model_with_g_3": {
+    "initial_layer": 1,
+    "final_layer": 2,
+    "dimensions_of_new_parts": [
+      0,
+      6
+    ],
+    "generator_shifts": [
+      0,
+      3
+    ],
+    "compatible_sequences": 64,
+    "nonzero_sequences": 63,
+    "nonzero_repaired_sequences_using_negative_exponents": 63,
+    "nonzero_sequences_whose_zero_one_words_fail_exact_projection": 63,
+    "top_class_one_integers": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        -2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ]
+  }
+}

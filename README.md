@@ -248,3 +248,9 @@ The [conductor-63 replay](seven-unit-preimages/README.md) verifies two explicit 
 norm preimages for the quadratic extension of the real conductor-9 field
 by \(\sqrt{21}\). It computes the subgroup products, checks the units, and
 certifies the two independent real sign columns.
+
+## Coherent cyclotomic unit norms
+
+The [coherent unit supplement](coherent-tail-units/README.md) recomputes
+horizontal and vertical norm products for 7 and 19, with exact signed
+lifts for 7 and two exhaustive finite coefficient checks.
