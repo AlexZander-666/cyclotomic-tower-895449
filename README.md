@@ -111,3 +111,14 @@ The [fourth-layer supplement](fourth-generator/README.md) verifies an explicit g
 ```sh
 python3 -I -B -S fourth-generator/verify.py --candidate fourth-generator/candidate.json
 ```
+
+## Explicit fifth-layer generator and first capitulation (v1.8.0)
+
+The [fifth-layer supplement](fifth-generator/README.md) verifies a generator of $P=(2,w)$ from 486 exact coordinates. Independent third- and ninth-power trace tests determine the named direction. Together with the existing certificates, they give the first capitulation layer of every base class and the minimum absolute degree of a generator for each nontrivial class.
+
+```sh
+out=$(mktemp -d)
+python3 -I -B -S fifth-generator/verify.py \
+  --layer3 ideal-generator/candidate.json --layer4 fourth-generator/candidate.json \
+  --candidate fifth-generator/candidate.json --output "$out/fifth.json"
+```
