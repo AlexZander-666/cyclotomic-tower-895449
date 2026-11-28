@@ -241,3 +241,10 @@ The [ordered-prefix replay](norm-character-prefix/README.md) compares
 two finite-field methods for all 226 tested primes and verifies the
 first missing conductor-nine component in each stated splitting
 family, as well as the finite even-parity model counts.
+
+## Two unit norm preimages at conductor 63
+
+The [conductor-63 replay](seven-unit-preimages/README.md) verifies two explicit unit
+norm preimages for the quadratic extension of the real conductor-9 field
+by \(\sqrt{21}\). It computes the subgroup products, checks the units, and
+certifies the two independent real sign columns.
