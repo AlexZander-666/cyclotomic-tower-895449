@@ -1,0 +1,11 @@
+{
+  "schema": "quadratic-unit-index-witness/v1",
+  "prime_q": 298483,
+  "principal_norm_witnesses_low_first": {
+    "3": [2,-1],
+    "53": [-1,-1,-1,1,1],
+    "107": [-1,1,0,-1],
+    "109": [-1,-1,0,-1,1,1],
+    "163": [-1,-1,-1,1]
+  }
+}

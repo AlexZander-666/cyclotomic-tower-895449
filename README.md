@@ -201,3 +201,10 @@ The [Lean supplement](tate-quotient-lean/README.md) verifies the
 additive-group identities and the kernel and cokernel of the quotient
 trace used in Tate descent, including the three-power geometric sum.
 It builds and replays independently of the arithmetic data.
+
+## Quadratic unit norm index
+
+The [standalone Python certificate](quadratic-unit-norm-index/README.md)
+proves class number one in the real cyclotomic degrees 1, 3, and 9 by
+Minkowski's bound and exact principal ideal norms. It also checks low-layer
+index examples and the finite augmentation-model trace controls.

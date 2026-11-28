@@ -1,0 +1,326 @@
+{
+  "exit_code": 0,
+  "f": 895449,
+  "index_examples": [
+    {
+      "degree": 1,
+      "e_3": 1,
+      "elementary_two_quotient_rank_when_H_class_number_is_odd": 0,
+      "f_q": 1,
+      "k": 0,
+      "quadratic_unit_norm_index_when_H_class_number_is_odd": 2,
+      "two_quotient_order_when_H_class_number_is_odd": 1
+    },
+    {
+      "degree": 3,
+      "e_3": 3,
+      "elementary_two_quotient_rank_when_H_class_number_is_odd": 2,
+      "f_q": 3,
+      "k": 1,
+      "quadratic_unit_norm_index_when_H_class_number_is_odd": 2,
+      "two_quotient_order_when_H_class_number_is_odd": 4
+    },
+    {
+      "degree": 9,
+      "e_3": 9,
+      "elementary_two_quotient_rank_when_H_class_number_is_odd": 8,
+      "f_q": 9,
+      "k": 2,
+      "quadratic_unit_norm_index_when_H_class_number_is_odd": 2,
+      "two_quotient_order_when_H_class_number_is_odd": 256
+    },
+    {
+      "degree": 27,
+      "e_3": 27,
+      "elementary_two_quotient_rank_when_H_class_number_is_odd": 26,
+      "f_q": 27,
+      "k": 3,
+      "quadratic_unit_norm_index_when_H_class_number_is_odd": 2,
+      "two_quotient_order_when_H_class_number_is_odd": 67108864
+    }
+  ],
+  "pure_real_class_numbers_certified_by_minkowski": [
+    {
+      "class_number": 1,
+      "degree": 1,
+      "k": 0,
+      "minkowski_bound": "1",
+      "polynomial_low_first": [
+        1,
+        1
+      ],
+      "power_discriminant": 1,
+      "small_prime_norm_witnesses": []
+    },
+    {
+      "class_number": 1,
+      "degree": 3,
+      "k": 1,
+      "minkowski_bound": "2",
+      "polynomial_low_first": [
+        1,
+        -3,
+        0,
+        1
+      ],
+      "power_discriminant": 81,
+      "small_prime_norm_witnesses": []
+    },
+    {
+      "class_number": 1,
+      "degree": 9,
+      "k": 2,
+      "minkowski_bound": "4480/27",
+      "polynomial_low_first": [
+        1,
+        9,
+        0,
+        -30,
+        0,
+        27,
+        0,
+        -9,
+        0,
+        1
+      ],
+      "power_discriminant": 31381059609,
+      "small_prime_norm_witnesses": [
+        {
+          "coordinates_low_first": [
+            2,
+            -1
+          ],
+          "norm": 3,
+          "p": 3,
+          "residue_degree": 1
+        },
+        {
+          "coordinates_low_first": [
+            -1,
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "norm": 53,
+          "p": 53,
+          "residue_degree": 1
+        },
+        {
+          "coordinates_low_first": [
+            -1,
+            1,
+            0,
+            -1
+          ],
+          "norm": 107,
+          "p": 107,
+          "residue_degree": 1
+        },
+        {
+          "coordinates_low_first": [
+            -1,
+            -1,
+            0,
+            -1,
+            1,
+            1
+          ],
+          "norm": 109,
+          "p": 109,
+          "residue_degree": 1
+        },
+        {
+          "coordinates_low_first": [
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "norm": 163,
+          "p": 163,
+          "residue_degree": 1
+        }
+      ]
+    }
+  ],
+  "schema": "quadratic-unit-index-portable/v1",
+  "scope": {
+    "actual_full_unit_computation": "none in this portable verifier",
+    "class_number_layers_computed": [
+      0,
+      1,
+      2
+    ],
+    "general_norm_index_inputs": "odd class number of H and the strongly ambiguous ideal-class formula",
+    "transition_validation": "abstract augmentation model through n=5"
+  },
+  "status": "QUADRATIC_UNIT_INDEX_PORTABLE_CHECKED",
+  "transition_augmentation_model": {
+    "irreducible_factors": [
+      {
+        "checked_proper_frobenius_exponents": [
+          1
+        ],
+        "conductor": 3,
+        "dimension": 2
+      },
+      {
+        "checked_proper_frobenius_exponents": [
+          3,
+          2
+        ],
+        "conductor": 9,
+        "dimension": 6
+      },
+      {
+        "checked_proper_frobenius_exponents": [
+          9,
+          6
+        ],
+        "conductor": 27,
+        "dimension": 18
+      },
+      {
+        "checked_proper_frobenius_exponents": [
+          27,
+          18
+        ],
+        "conductor": 81,
+        "dimension": 54
+      },
+      {
+        "checked_proper_frobenius_exponents": [
+          81,
+          54
+        ],
+        "conductor": 243,
+        "dimension": 162
+      }
+    ],
+    "proof_scope": "checks in an abstract augmentation model; the actual natural maps are established by norm and extension",
+    "tested_pairs": [
+      {
+        "inclusion_times_norm_is_trace": true,
+        "invariant_dimension": 0,
+        "k": 0,
+        "n": 1,
+        "norm_kernel_dimension": 2,
+        "norm_times_inclusion_is_one": true
+      },
+      {
+        "inclusion_times_norm_is_trace": true,
+        "invariant_dimension": 0,
+        "k": 0,
+        "n": 2,
+        "norm_kernel_dimension": 8,
+        "norm_times_inclusion_is_one": true
+      },
+      {
+        "inclusion_times_norm_is_trace": true,
+        "invariant_dimension": 2,
+        "k": 1,
+        "n": 2,
+        "norm_kernel_dimension": 6,
+        "norm_times_inclusion_is_one": true
+      },
+      {
+        "inclusion_times_norm_is_trace": true,
+        "invariant_dimension": 0,
+        "k": 0,
+        "n": 3,
+        "norm_kernel_dimension": 26,
+        "norm_times_inclusion_is_one": true
+      },
+      {
+        "inclusion_times_norm_is_trace": true,
+        "invariant_dimension": 2,
+        "k": 1,
+        "n": 3,
+        "norm_kernel_dimension": 24,
+        "norm_times_inclusion_is_one": true
+      },
+      {
+        "inclusion_times_norm_is_trace": true,
+        "invariant_dimension": 8,
+        "k": 2,
+        "n": 3,
+        "norm_kernel_dimension": 18,
+        "norm_times_inclusion_is_one": true
+      },
+      {
+        "inclusion_times_norm_is_trace": true,
+        "invariant_dimension": 0,
+        "k": 0,
+        "n": 4,
+        "norm_kernel_dimension": 80,
+        "norm_times_inclusion_is_one": true
+      },
+      {
+        "inclusion_times_norm_is_trace": true,
+        "invariant_dimension": 2,
+        "k": 1,
+        "n": 4,
+        "norm_kernel_dimension": 78,
+        "norm_times_inclusion_is_one": true
+      },
+      {
+        "inclusion_times_norm_is_trace": true,
+        "invariant_dimension": 8,
+        "k": 2,
+        "n": 4,
+        "norm_kernel_dimension": 72,
+        "norm_times_inclusion_is_one": true
+      },
+      {
+        "inclusion_times_norm_is_trace": true,
+        "invariant_dimension": 26,
+        "k": 3,
+        "n": 4,
+        "norm_kernel_dimension": 54,
+        "norm_times_inclusion_is_one": true
+      },
+      {
+        "inclusion_times_norm_is_trace": true,
+        "invariant_dimension": 0,
+        "k": 0,
+        "n": 5,
+        "norm_kernel_dimension": 242,
+        "norm_times_inclusion_is_one": true
+      },
+      {
+        "inclusion_times_norm_is_trace": true,
+        "invariant_dimension": 2,
+        "k": 1,
+        "n": 5,
+        "norm_kernel_dimension": 240,
+        "norm_times_inclusion_is_one": true
+      },
+      {
+        "inclusion_times_norm_is_trace": true,
+        "invariant_dimension": 8,
+        "k": 2,
+        "n": 5,
+        "norm_kernel_dimension": 234,
+        "norm_times_inclusion_is_one": true
+      },
+      {
+        "inclusion_times_norm_is_trace": true,
+        "invariant_dimension": 26,
+        "k": 3,
+        "n": 5,
+        "norm_kernel_dimension": 216,
+        "norm_times_inclusion_is_one": true
+      },
+      {
+        "inclusion_times_norm_is_trace": true,
+        "invariant_dimension": 80,
+        "k": 4,
+        "n": 5,
+        "norm_kernel_dimension": 162,
+        "norm_times_inclusion_is_one": true
+      }
+    ]
+  },
+  "witness_sha256": "8aefecf5f2c1dbfe53f1232b8a36f8f6daecb455c68355a3df53070f32a4f7d9"
+}
