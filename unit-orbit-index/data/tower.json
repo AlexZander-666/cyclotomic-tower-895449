@@ -1,0 +1,299 @@
+{
+  "certified_low_ordinary_class_numbers": [
+    27,
+    729
+  ],
+  "discriminant": 895449,
+  "extension_rows": [
+    {
+      "gap": 4,
+      "kernel_order": 9,
+      "layer": 0
+    },
+    {
+      "gap": 5,
+      "kernel_order": 27,
+      "layer": 0
+    },
+    {
+      "gap": 4,
+      "kernel_order": 243,
+      "layer": 1
+    },
+    {
+      "gap": 5,
+      "kernel_order": 729,
+      "layer": 1
+    },
+    {
+      "gap": 4,
+      "kernel_order": 6561,
+      "layer": 2
+    },
+    {
+      "gap": 5,
+      "kernel_order": 19683,
+      "layer": 2
+    },
+    {
+      "gap": 4,
+      "kernel_order": 19683,
+      "layer": 3
+    },
+    {
+      "gap": 5,
+      "kernel_order": 59049,
+      "layer": 3
+    }
+  ],
+  "gamma_class_columns": [
+    [
+      7,
+      9,
+      189
+    ],
+    [
+      8,
+      4,
+      0
+    ],
+    [
+      1,
+      5,
+      19
+    ]
+  ],
+  "gamma_unit_columns": [
+    [
+      4,
+      3,
+      0
+    ],
+    [
+      6,
+      25,
+      9
+    ],
+    [
+      8,
+      6,
+      64
+    ]
+  ],
+  "moduli": [
+    9,
+    27,
+    243
+  ],
+  "reference_rows": [
+    {
+      "class_extension_kernel_orders_at_gaps_4_5": [
+        9,
+        27
+      ],
+      "finite_negative_norm_image_orders_at_gaps_4_5": [
+        3,
+        1
+      ],
+      "full_unit_quotient": {
+        "invariant_factors": [
+          27
+        ],
+        "order": 27,
+        "torsion_counts": [
+          1,
+          3,
+          9,
+          27,
+          27,
+          27
+        ]
+      },
+      "ordinary": {
+        "invariant_factors": [
+          3,
+          9
+        ],
+        "order": 27,
+        "torsion_counts": [
+          1,
+          9,
+          27,
+          27,
+          27,
+          27
+        ]
+      }
+    },
+    {
+      "class_extension_kernel_orders_at_gaps_4_5": [
+        243,
+        729
+      ],
+      "finite_negative_norm_image_orders_at_gaps_4_5": [
+        3,
+        1
+      ],
+      "full_unit_quotient": {
+        "invariant_factors": [
+          3,
+          3,
+          81
+        ],
+        "order": 729,
+        "torsion_counts": [
+          1,
+          27,
+          81,
+          243,
+          729,
+          729
+        ]
+      },
+      "ordinary": {
+        "invariant_factors": [
+          3,
+          9,
+          27
+        ],
+        "order": 729,
+        "torsion_counts": [
+          1,
+          27,
+          243,
+          729,
+          729,
+          729
+        ]
+      }
+    },
+    {
+      "class_extension_kernel_orders_at_gaps_4_5": [
+        6561,
+        19683
+      ],
+      "finite_negative_norm_image_orders_at_gaps_4_5": [
+        3,
+        1
+      ],
+      "full_unit_quotient": {
+        "invariant_factors": [
+          9,
+          9,
+          243
+        ],
+        "order": 19683,
+        "torsion_counts": [
+          1,
+          27,
+          729,
+          2187,
+          6561,
+          19683
+        ]
+      },
+      "ordinary": {
+        "invariant_factors": [
+          9,
+          27,
+          81
+        ],
+        "order": 19683,
+        "torsion_counts": [
+          1,
+          27,
+          729,
+          6561,
+          19683,
+          19683
+        ]
+      }
+    },
+    {
+      "class_extension_kernel_orders_at_gaps_4_5": [
+        19683,
+        59049
+      ],
+      "finite_negative_norm_image_orders_at_gaps_4_5": [
+        3,
+        1
+      ],
+      "full_unit_quotient": {
+        "invariant_factors": [
+          9,
+          27,
+          243
+        ],
+        "order": 59049,
+        "torsion_counts": [
+          1,
+          27,
+          729,
+          6561,
+          19683,
+          59049
+        ]
+      },
+      "ordinary": {
+        "invariant_factors": [
+          9,
+          27,
+          243
+        ],
+        "order": 59049,
+        "torsion_counts": [
+          1,
+          27,
+          729,
+          6561,
+          19683,
+          59049
+        ]
+      }
+    }
+  ],
+  "w_free_columns": [
+    [
+      [
+        27
+      ]
+    ],
+    [
+      [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -21,
+        9,
+        3
+      ],
+      [
+        0,
+        0,
+        270,
+        -132,
+        -51
+      ],
+      [
+        0,
+        0,
+        -810,
+        405,
+        162
+      ]
+    ]
+  ]
+}

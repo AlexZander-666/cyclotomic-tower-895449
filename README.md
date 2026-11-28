@@ -254,3 +254,9 @@ certifies the two independent real sign columns.
 The [coherent unit supplement](coherent-tail-units/README.md) recomputes
 horizontal and vertical norm products for 7 and 19, with exact signed
 lifts for 7 and two exhaustive finite coefficient checks.
+
+## Finite unit-orbit ranks and indices
+
+The [unit-orbit supplement](unit-orbit-index/README.md) replays eight residue-rank
+certificates, six exact unit-lattice index computations, and a finite full-unit
+norm comparison for discriminant 895449.

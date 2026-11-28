@@ -1,0 +1,527 @@
+[
+  {
+    "base_eta_lattice": {
+      "hermite_columns": [],
+      "index": 1,
+      "smith_factors": []
+    },
+    "bnfcertify": [
+      1,
+      1
+    ],
+    "class_invariants": [
+      [],
+      []
+    ],
+    "class_numbers": [
+      1,
+      1
+    ],
+    "d": 1,
+    "generated_with_beta": {
+      "hermite_columns": [
+        [
+          1
+        ]
+      ],
+      "index": 1,
+      "smith_factors": [
+        1
+      ]
+    },
+    "generated_with_delta": {
+      "hermite_columns": [
+        [
+          2
+        ]
+      ],
+      "index": 2,
+      "smith_factors": [
+        2
+      ]
+    },
+    "k": 0,
+    "matches_prediction": true,
+    "s": 7
+  },
+  {
+    "base_eta_lattice": {
+      "hermite_columns": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "index": 1,
+      "smith_factors": [
+        1,
+        1
+      ]
+    },
+    "bnfcertify": [
+      1,
+      1
+    ],
+    "class_invariants": [
+      [],
+      []
+    ],
+    "class_numbers": [
+      1,
+      1
+    ],
+    "d": 3,
+    "generated_with_beta": {
+      "hermite_columns": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "index": 4,
+      "smith_factors": [
+        1,
+        1,
+        1,
+        2,
+        2
+      ]
+    },
+    "generated_with_delta": {
+      "hermite_columns": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          2,
+          2
+        ]
+      ],
+      "index": 32,
+      "smith_factors": [
+        1,
+        1,
+        2,
+        4,
+        4
+      ]
+    },
+    "k": 1,
+    "matches_prediction": true,
+    "s": 7
+  },
+  {
+    "base_eta_lattice": {
+      "hermite_columns": [],
+      "index": 1,
+      "smith_factors": []
+    },
+    "bnfcertify": [
+      1,
+      1
+    ],
+    "class_invariants": [
+      [],
+      []
+    ],
+    "class_numbers": [
+      1,
+      1
+    ],
+    "d": 1,
+    "generated_with_beta": {
+      "hermite_columns": [
+        [
+          1
+        ]
+      ],
+      "index": 1,
+      "smith_factors": [
+        1
+      ]
+    },
+    "generated_with_delta": {
+      "hermite_columns": [
+        [
+          2
+        ]
+      ],
+      "index": 2,
+      "smith_factors": [
+        2
+      ]
+    },
+    "k": 0,
+    "matches_prediction": true,
+    "s": 19
+  },
+  {
+    "base_eta_lattice": {
+      "hermite_columns": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "index": 1,
+      "smith_factors": [
+        1,
+        1
+      ]
+    },
+    "bnfcertify": [
+      1,
+      1
+    ],
+    "class_invariants": [
+      [],
+      []
+    ],
+    "class_numbers": [
+      1,
+      1
+    ],
+    "d": 3,
+    "generated_with_beta": {
+      "hermite_columns": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "index": 4,
+      "smith_factors": [
+        1,
+        1,
+        1,
+        2,
+        2
+      ]
+    },
+    "generated_with_delta": {
+      "hermite_columns": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          2
+        ]
+      ],
+      "index": 32,
+      "smith_factors": [
+        1,
+        1,
+        2,
+        4,
+        4
+      ]
+    },
+    "k": 1,
+    "matches_prediction": true,
+    "s": 19
+  },
+  {
+    "base_eta_lattice": {
+      "hermite_columns": [],
+      "index": 1,
+      "smith_factors": []
+    },
+    "bnfcertify": [
+      1,
+      1
+    ],
+    "class_invariants": [
+      [],
+      []
+    ],
+    "class_numbers": [
+      1,
+      1
+    ],
+    "d": 1,
+    "generated_with_beta": {
+      "hermite_columns": [
+        [
+          1
+        ]
+      ],
+      "index": 1,
+      "smith_factors": [
+        1
+      ]
+    },
+    "generated_with_delta": {
+      "hermite_columns": [
+        [
+          2
+        ]
+      ],
+      "index": 2,
+      "smith_factors": [
+        2
+      ]
+    },
+    "k": 0,
+    "matches_prediction": true,
+    "s": 71
+  },
+  {
+    "base_eta_lattice": {
+      "hermite_columns": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "index": 1,
+      "smith_factors": [
+        1,
+        1
+      ]
+    },
+    "bnfcertify": [
+      1,
+      1
+    ],
+    "class_invariants": [
+      [],
+      [
+        2,
+        2
+      ]
+    ],
+    "class_numbers": [
+      1,
+      4
+    ],
+    "d": 3,
+    "generated_with_beta": {
+      "hermite_columns": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          1,
+          1
+        ]
+      ],
+      "index": 16,
+      "smith_factors": [
+        1,
+        1,
+        1,
+        4,
+        4
+      ]
+    },
+    "generated_with_delta": {
+      "hermite_columns": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          2,
+          2
+        ]
+      ],
+      "index": 128,
+      "smith_factors": [
+        1,
+        1,
+        2,
+        8,
+        8
+      ]
+    },
+    "k": 1,
+    "matches_prediction": true,
+    "s": 71
+  }
+]
