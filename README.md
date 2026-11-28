@@ -166,3 +166,10 @@ python3 -I -B -S period-units/verify.py --output "$(mktemp -d)"
 ## Complete sixth-layer sextic capitulation
 
 The [sixth-layer supplement](sextic-sixth/README.md) proves principalization of all 729 ordinary sextic classes and supplies generators for their standard representatives. Its 486 new classes have minimum generator degree 1458. The entry point replays the lower-layer certificates and checks the directed norm, trace and full HNF table.
+
+## Two negative-unit orbits and their norm quotients
+
+The [unit-saturation supplement](unit-saturation/README.md) gives the exact
+degree-54 unit that adjoins to the older second-layer orbit. It replays both
+oriented power identities, proves the two-orbit minimum for the stable
+59,049-element group, and computes the norm quotients to layer two.
