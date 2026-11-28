@@ -338,3 +338,16 @@ cd norm-witness-17
 sha256sum -c SHA256SUMS
 python3 -I -B -S verify.py /path/to/new-witness.json
 ~~~
+
+## One-prime norm support and simple adjacent divisors
+
+The [conductor-3457 certificate](one-prime-norm-support/README.md) compares
+three split primes in one certified sextic field. At 31, an exact norm
+witness has coefficients ±2 in its divisor, while every single adjacent
+pair with coefficients ±1 fails. The two other primes give controls.
+
+~~~sh
+cd one-prime-norm-support
+sha256sum -c SHA256SUMS
+python3 -I -B -S verify.py --gp gp
+~~~
