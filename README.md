@@ -212,3 +212,10 @@ index examples and the finite augmentation-model trace controls.
 ## Coherent mixed unit in the sextic and quadratic layers
 
 The standalone [coherent mixed-unit certificate](coherent-mixed-unit/README.md) checks the directed sextic unit, its two norms, and the first three real cyclotomic unit orbits. The standard-library replay uses the frozen certified input. An optional PARI/GP replay regenerates the three bottom-field transcripts and checks the sextic unit in the primitive field.
+
+## Split-prime quadratic norms
+
+The [split-prime certificate](split-quadratic-norms/README.md)
+recomputes residue characters and exact sextic unit norms for the
+29 qualifying primes through 1000 and checks the finite bounds
+that determine both horizontal norm indices at every layer.
