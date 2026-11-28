@@ -1,0 +1,7 @@
+{
+  "cubic_gp_input_sha256": "939de7ce7178c86a500b06c4ed1f1ed4b6a678eb56fcb51d2017a92a9cd50610",
+  "cubic_gp_stdout_sha256": "d7f4cda878a11e25a3273419b87cdda1f1bb90668ec2101360372f79f261b55e",
+  "dyadic_regression_sha256": "0b29cdb80842932edc16ccfd402d8d38e10fd3519cf804243bfb015cefbb681e",
+  "independent_screen_sha256": "33ee6d3115eafdebe3300c79e61eadb134fa197eac81acf6d90434afc70adcee",
+  "phase1_screen_sha256": "45791cd634e812da4c146968d9708e97811b8c129fb7c273c66d8ff582044c0c"
+}

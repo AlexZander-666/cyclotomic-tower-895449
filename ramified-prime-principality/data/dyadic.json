@@ -1,0 +1,4848 @@
+{
+  "b_orbit_parameters": [
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1
+    ]
+  ],
+  "b_pow7_low_first": [
+    9,
+    -28,
+    6
+  ],
+  "exit_code": 0,
+  "norm_positive_unit_real_signs": [
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      -1,
+      -1
+    ],
+    [
+      -1,
+      -1,
+      1
+    ],
+    [
+      -1,
+      1,
+      -1
+    ]
+  ],
+  "pairing_1_1": 1,
+  "receipt_sha256": "45791cd634e812da4c146968d9708e97811b8c129fb7c273c66d8ff582044c0c",
+  "status": "EXACT_CUBIC_UNIT_SIGNATURES_AND_DYADIC_TRACE_CHECKED",
+  "totally_positive_normalizations": [
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 71,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        7,
+        1,
+        -1
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 199,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        6,
+        -1,
+        0
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 379,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        20,
+        -4,
+        -5
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 503,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        11,
+        2,
+        -1
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 523,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        11,
+        -3,
+        -1
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 739,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        11,
+        4,
+        0
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 971,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        10,
+        -1,
+        0
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 1619,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        16,
+        9,
+        1
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 1871,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        12,
+        5,
+        1
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 1907,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        17,
+        1,
+        -2
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 2179,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        6,
+        3,
+        4
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 2287,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        8,
+        4,
+        3
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 2339,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        14,
+        3,
+        0
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 2447,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        21,
+        5,
+        -2
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 2503,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        2,
+        3,
+        8
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 2591,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        23,
+        -4,
+        -4
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 2699,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        19,
+        8,
+        0
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 2719,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        36,
+        -11,
+        -7
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 2791,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        29,
+        1,
+        -6
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 2843,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        4,
+        0,
+        7
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 3511,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        26,
+        3,
+        -4
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 3527,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        9,
+        13,
+        6
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 3547,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        3,
+        4,
+        8
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 3583,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        34,
+        -5,
+        -8
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 3779,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        29,
+        -3,
+        -6
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 3907,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        48,
+        -8,
+        -13
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 4051,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        13,
+        5,
+        2
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 4519,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        19,
+        2,
+        -1
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 4751,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        19,
+        1,
+        -1
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 4787,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        15,
+        10,
+        3
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 5167,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        39,
+        -7,
+        -9
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 5527,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        15,
+        12,
+        4
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 5779,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        18,
+        -1,
+        0
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 5903,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        4,
+        5,
+        9
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 6011,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        11,
+        4,
+        4
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 6047,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        32,
+        9,
+        -3
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 7019,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        31,
+        -6,
+        -5
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 7039,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        39,
+        -15,
+        -5
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 7451,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        3,
+        6,
+        11
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 7507,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        2,
+        7,
+        12
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 7523,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        24,
+        16,
+        3
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 7559,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        43,
+        -10,
+        -9
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 7687,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        7,
+        -7,
+        11
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 7883,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        8,
+        4,
+        7
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 7919,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        29,
+        -11,
+        -2
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 8171,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        31,
+        -3,
+        -5
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 8243,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        3,
+        4,
+        12
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 8263,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        44,
+        -15,
+        -7
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 8747,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        20,
+        17,
+        5
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 8783,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        23,
+        2,
+        -1
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 8803,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        23,
+        -3,
+        -1
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 8963,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        50,
+        -9,
+        -12
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 9091,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        24,
+        4,
+        -1
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 9431,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        26,
+        19,
+        4
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 9719,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        63,
+        -10,
+        -17
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 10079,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        55,
+        1,
+        -13
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 10243,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        54,
+        -13,
+        -12
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 11087,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        35,
+        14,
+        -1
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 11287,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        67,
+        -14,
+        -17
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 11699,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        11,
+        -4,
+        8
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 11863,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        37,
+        13,
+        -2
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 11987,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        50,
+        -17,
+        -8
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 12547,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        11,
+        5,
+        7
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 12763,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        55,
+        -10,
+        -13
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 12979,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        34,
+        15,
+        0
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 13103,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        49,
+        -11,
+        -10
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 13411,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        12,
+        0,
+        7
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 13591,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        12,
+        -7,
+        9
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 13627,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        33,
+        9,
+        -2
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 13859,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        38,
+        -13,
+        -4
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 14779,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        52,
+        -11,
+        -11
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 14851,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        41,
+        -11,
+        -6
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 15083,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        29,
+        1,
+        -2
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 15391,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        27,
+        1,
+        -1
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 15607,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        23,
+        24,
+        8
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 15767,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        16,
+        1,
+        5
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 15823,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        79,
+        -15,
+        -21
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 16487,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        3,
+        10,
+        15
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 16651,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        34,
+        -1,
+        -4
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 16903,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        47,
+        1,
+        -9
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 17099,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        3,
+        13,
+        15
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 17299,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        11,
+        -6,
+        11
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 17747,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        36,
+        -11,
+        -3
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 18127,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        52,
+        -19,
+        -7
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 18287,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        39,
+        -12,
+        -4
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 18451,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        35,
+        0,
+        -4
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 18539,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        48,
+        -15,
+        -7
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 19403,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        35,
+        21,
+        3
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 19819,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        59,
+        4,
+        -12
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 20123,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        75,
+        -19,
+        -17
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 20663,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        36,
+        12,
+        -1
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 20719,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        41,
+        1,
+        -6
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 21943,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        48,
+        12,
+        -5
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 22067,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        32,
+        13,
+        1
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 22247,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        16,
+        0,
+        7
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 22283,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        23,
+        -3,
+        3
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 22643,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        27,
+        13,
+        3
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 23003,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        90,
+        -17,
+        -24
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 23039,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        71,
+        -14,
+        -17
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 23327,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        31,
+        8,
+        0
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 23743,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        31,
+        2,
+        -1
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 24103,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        22,
+        7,
+        4
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 24571,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        6,
+        3,
+        16
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 24967,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        40,
+        9,
+        -3
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 25163,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        12,
+        -7,
+        13
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 25219,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        75,
+        -20,
+        -16
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 25307,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        11,
+        5,
+        11
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 25579,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        11,
+        6,
+        11
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 25759,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        37,
+        -11,
+        -2
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 25847,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        8,
+        0,
+        15
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 25903,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        47,
+        -4,
+        -8
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 25919,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        28,
+        -3,
+        1
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 26099,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        7,
+        -6,
+        19
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 26711,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        4,
+        13,
+        17
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 26731,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        4,
+        4,
+        19
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 26839,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        76,
+        4,
+        -17
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 27091,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        39,
+        13,
+        -1
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 27271,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        55,
+        -15,
+        -9
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 27487,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        61,
+        -19,
+        -10
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 27827,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        1,
+        9,
+        22
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 27883,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        58,
+        -9,
+        -12
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 27919,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        24,
+        13,
+        5
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 28027,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        12,
+        4,
+        11
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 28151,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        64,
+        9,
+        -11
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 28619,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        27,
+        10,
+        3
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 29287,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        63,
+        -16,
+        -12
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 29303,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        65,
+        1,
+        -14
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 29339,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        15,
+        -6,
+        11
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 29483,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        68,
+        -23,
+        -11
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 29879,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        29,
+        21,
+        6
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 30059,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        22,
+        19,
+        8
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 30187,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        12,
+        -3,
+        13
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 30367,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        31,
+        25,
+        7
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 30707,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        69,
+        5,
+        -14
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 30727,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        17,
+        -7,
+        10
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 30763,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        52,
+        -20,
+        -5
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 30851,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        88,
+        -15,
+        -23
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 30871,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        32,
+        21,
+        5
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 31123,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        72,
+        -12,
+        -17
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 31231,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        19,
+        1,
+        7
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 31751,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        35,
+        -7,
+        -1
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 31771,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        52,
+        0,
+        -9
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 32203,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        30,
+        35,
+        12
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 32363,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        42,
+        -9,
+        -4
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 32491,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        41,
+        21,
+        2
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 32563,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        27,
+        21,
+        7
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 32579,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        21,
+        1,
+        6
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 32887,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        43,
+        1,
+        -5
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 32939,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        15,
+        -3,
+        11
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 33083,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        62,
+        3,
+        -12
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 33247,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        24,
+        28,
+        11
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 33623,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        44,
+        -8,
+        -5
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 33679,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        13,
+        -15,
+        18
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 33767,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        63,
+        4,
+        -12
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 34019,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        4,
+        12,
+        19
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 34147,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        32,
+        -7,
+        1
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 34183,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        8,
+        -4,
+        19
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 34651,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        51,
+        -18,
+        -5
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 34667,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        56,
+        16,
+        -5
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 34703,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        28,
+        8,
+        3
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 35227,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        37,
+        1,
+        -2
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 35407,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        37,
+        17,
+        2
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 35963,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        48,
+        -3,
+        -7
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 36251,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        27,
+        30,
+        11
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 36739,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        35,
+        20,
+        4
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 37171,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        44,
+        -4,
+        -5
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 37243,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        84,
+        -24,
+        -17
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 37423,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        39,
+        30,
+        7
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 37619,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        51,
+        21,
+        -1
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 38971,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        39,
+        -11,
+        -1
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 39239,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        41,
+        -11,
+        -2
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 40879,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        48,
+        -12,
+        -5
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 41023,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        16,
+        -20,
+        19
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 41131,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        35,
+        4,
+        0
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 41183,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        68,
+        -16,
+        -13
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 41203,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        47,
+        -10,
+        -5
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 42407,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        77,
+        -23,
+        -14
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 42751,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        102,
+        -25,
+        -24
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 43271,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        57,
+        -3,
+        -10
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 43291,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        54,
+        3,
+        -8
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 43451,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        57,
+        13,
+        -6
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 43487,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        11,
+        6,
+        15
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 43759,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        69,
+        13,
+        -10
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 44119,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        31,
+        9,
+        3
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 44263,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        5,
+        5,
+        22
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 45127,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        80,
+        -31,
+        -11
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 45307,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        45,
+        -15,
+        -2
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 45503,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        79,
+        -20,
+        -16
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 45631,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        54,
+        -9,
+        -8
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 45667,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        32,
+        -8,
+        3
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 45971,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        111,
+        -22,
+        -29
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 46171,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        23,
+        5,
+        7
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 46279,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        36,
+        9,
+        1
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 46439,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        7,
+        9,
+        19
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 46639,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        51,
+        9,
+        -5
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 47251,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        7,
+        10,
+        19
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 47303,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        31,
+        12,
+        4
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 47591,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        76,
+        -12,
+        -17
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        0,
+        -1,
+        0
+      ],
+      "s": 47807,
+      "signs_before_normalization": [
+        1,
+        -1,
+        -1
+      ],
+      "totally_positive_generator": [
+        12,
+        -3,
+        17
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 48023,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        79,
+        -28,
+        -12
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 48131,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        68,
+        -24,
+        -9
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 48311,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        47,
+        28,
+        4
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 48383,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        49,
+        25,
+        2
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 48491,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        79,
+        -26,
+        -13
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 48527,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        40,
+        -8,
+        -1
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        -2,
+        1,
+        1
+      ],
+      "s": 48799,
+      "signs_before_normalization": [
+        -1,
+        -1,
+        1
+      ],
+      "totally_positive_generator": [
+        23,
+        34,
+        15
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        1,
+        0,
+        0
+      ],
+      "s": 49031,
+      "signs_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "totally_positive_generator": [
+        24,
+        8,
+        7
+      ]
+    },
+    {
+      "dyadic_parameter": [
+        1,
+        0,
+        0
+      ],
+      "normalizing_unit": [
+        2,
+        0,
+        -1
+      ],
+      "s": 49787,
+      "signs_before_normalization": [
+        -1,
+        1,
+        -1
+      ],
+      "totally_positive_generator": [
+        88,
+        -16,
+        -21
+      ]
+    }
+  ],
+  "trace_zero_annihilator": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0
+    ]
+  ]
+}

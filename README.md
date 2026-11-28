@@ -219,3 +219,11 @@ The [split-prime certificate](split-quadratic-norms/README.md)
 recomputes residue characters and exact sextic unit norms for the
 29 qualifying primes through 1000 and checks the finite bounds
 that determine both horizontal norm indices at every layer.
+
+## Ramified-prime principality and dyadic signs
+
+The [ramified-prime supplement](ramified-prime-principality/README.md)
+checks exact dyadic symbols, directed cubic generators and
+principality controls. It replays the 208 square-residue cases of
+a larger first-layer scan and gives the reciprocity argument for
+the uniform first-layer comparison.
