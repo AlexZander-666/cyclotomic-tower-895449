@@ -146,3 +146,11 @@ The [sextic fourth-layer supplement](sextic-fourth/README.md) verifies a degree-
 ```sh
 python3 -I -B -S sextic-fourth/verify.py --output "$(mktemp -d)"
 ```
+
+## Explicit fifth-layer generators for all 243 sextic classes (v1.12.0)
+
+The [sextic fifth-layer supplement](sextic-fifth/README.md) adds the fifth-layer generator of $P$ to the three earlier directions. It checks the oriented correction $\theta_P$, all standard ideal HNFs, and the first layers and minimum generator degrees. The [complete table](sextic-fifth/representatives.csv) includes a generator formula for each representative.
+
+```sh
+python3 -I -B -S sextic-fifth/verify.py --output "$(mktemp -d)"
+```
