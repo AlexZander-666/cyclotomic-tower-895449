@@ -1,0 +1,59 @@
+{
+  "common_layer0_value": "+1",
+  "exit_code": 0,
+  "gamma_ordered_orbit_in_1_t_t2": [
+    [
+      0,
+      -1,
+      0
+    ],
+    [
+      -2,
+      1,
+      1
+    ],
+    [
+      2,
+      0,
+      -1
+    ]
+  ],
+  "independent_base_only_layers": [
+    0,
+    1,
+    2
+  ],
+  "independent_base_quotient_ranks": [
+    0,
+    2,
+    8
+  ],
+  "independent_base_sha256": "e8f84f915936f72147548c7fe9333214395cd3a0475b7e65dcf0296df87dfe14",
+  "mixed_lift_sha256": "d6a900d5a7642b1e6def6d41db5624508d8ace7696b54cd03502d1a2badd060d",
+  "norm_orbit_signed_coordinates_in_f1_f2_and_minus_one": [
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      -1,
+      -1,
+      1
+    ]
+  ],
+  "positive_fundamental_basis_inside_sextic": [
+    "-f2",
+    "f1"
+  ],
+  "sextic_lift_layers": [
+    0,
+    1
+  ],
+  "status": "COHERENT_MIXED_UNIT_AND_BASE_ORIENTATION_MATCH"
+}

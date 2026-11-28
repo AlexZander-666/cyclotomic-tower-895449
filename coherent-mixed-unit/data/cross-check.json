@@ -1,0 +1,64 @@
+{
+  "exit_code": 0,
+  "gp": {
+    "certified_basis": {
+      "bytes": 2803,
+      "path": "opus/MOD4-895449-UNIVERSAL-NORMS/direct/evidence/layer1.stdout",
+      "sha256": "2941491fad2488acfa10244ca8aaa057eea313cf700a7470ea7f5890841b1280"
+    },
+    "exit": {
+      "bytes": 2,
+      "path": "run/mod4-895449-coherent-mixed-unit/validation/primitive.exit",
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "input": {
+      "bytes": 2891,
+      "path": "run/mod4-895449-coherent-mixed-unit/validation/primitive-input.gp",
+      "sha256": "184c94b985316587a952e1b56ce6b17dda97221728b40467ad7bd797b9cf0bdb"
+    },
+    "source": {
+      "bytes": 1083,
+      "path": "opus/MOD4-895449-COHERENT-MIXED-UNIT/direct/check_primitive.gp",
+      "sha256": "feaa9ec0a09b300d753dbf881b95d6ef3fefa134e815fd1556793faedeb39f86"
+    },
+    "stderr": {
+      "bytes": 0,
+      "path": "run/mod4-895449-coherent-mixed-unit/validation/primitive.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stdout": {
+      "bytes": 100,
+      "path": "run/mod4-895449-coherent-mixed-unit/validation/primitive.stdout",
+      "sha256": "b4f45cd32363193ba7b169279c927ded7f823033dfeaee51a7663f2905f6702c"
+    },
+    "tool": {
+      "bytes": 9532160,
+      "path": "run/mod4-residual-rank/pari/unpack/usr/bin/gp",
+      "sha256": "df17445b037bc4331edadb5023853f3ebfaac26fc7ff1da03c9d03926ccce822"
+    }
+  },
+  "gp_aut_group": "nfgaloisconj on the original reduced primitive polynomial",
+  "gp_failure_control": {
+    "bytes": 241,
+    "path": "run/mod4-895449-coherent-mixed-unit/validation/first-primitive-primitive.stderr",
+    "sha256": "da0509a627b5964fbaf0f48ad882f27d351d7f72188e29e0baf9c3941482ce42"
+  },
+  "independent_same_bytes_replay": {
+    "bytes": 7487,
+    "path": "run/mod4-895449-coherent-mixed-unit/validation/replay.json",
+    "sha256": "d6a900d5a7642b1e6def6d41db5624508d8ace7696b54cd03502d1a2badd060d"
+  },
+  "invocation_id": "10666e1bf4f04f448d4af703217ab02f",
+  "primary": {
+    "bytes": 7487,
+    "path": "run/mod4-895449-coherent-mixed-unit/validation/receipt.json",
+    "sha256": "d6a900d5a7642b1e6def6d41db5624508d8ace7696b54cd03502d1a2badd060d"
+  },
+  "status": "COHERENT_MIXED_UNIT_CROSSCHECKED",
+  "unit": "spark-mod4-895449-coherent-mixed-unit.service",
+  "watch_log": {
+    "bytes": 219,
+    "path": "run/mod4-895449-coherent-mixed-unit/validation/watch.log",
+    "sha256": "1c031c348889020dc32518586c56b43e90fd84cae18c34beeed366c0b3ba9369"
+  }
+}

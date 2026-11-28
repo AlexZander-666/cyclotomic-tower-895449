@@ -1,0 +1,856 @@
+{
+  "exit_code": 0,
+  "layers": [
+    {
+      "b_absolute_norms": [
+        1
+      ],
+      "b_orbit": [
+        [
+          1
+        ]
+      ],
+      "b_signed_columns": [
+        [
+          0
+        ]
+      ],
+      "bnfcertify": 1,
+      "class_number": 1,
+      "degree": 1,
+      "fundamental_absolute_norms": [],
+      "fundamental_units": [],
+      "layer": 0,
+      "mod2_rank": 0,
+      "orbit_tags": [
+        1
+      ],
+      "pari": [
+        2,
+        15,
+        4
+      ],
+      "pi_ratio": [
+        1
+      ],
+      "pi_ratio_mod2_rank": 0,
+      "pi_ratio_signed_coordinates": [
+        0
+      ],
+      "pi_ratio_sqrt": [
+        1
+      ],
+      "pi_ratio_sqrt_signed_coordinates": [
+        0
+      ],
+      "polynomial": [
+        1,
+        1
+      ],
+      "root_order": 3,
+      "unit_quotient_dimension": 0,
+      "wrong_sign_absolute_norms": [
+        -1
+      ],
+      "wrong_sign_signed_columns": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "b_absolute_norms": [
+        1,
+        1,
+        1
+      ],
+      "b_orbit": [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          -2,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          -1
+        ]
+      ],
+      "b_signed_columns": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "bnfcertify": 1,
+      "class_number": 1,
+      "degree": 3,
+      "fundamental_absolute_norms": [
+        1,
+        1
+      ],
+      "fundamental_units": [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          -2,
+          1,
+          1
+        ]
+      ],
+      "layer": 1,
+      "mixed_layer_wrong_sign_target": [
+        -1,
+        0,
+        0
+      ],
+      "mod2_rank": 2,
+      "orbit_tags": [
+        1,
+        4,
+        7
+      ],
+      "pari": [
+        2,
+        15,
+        4
+      ],
+      "pi_ratio": [
+        -1,
+        3,
+        2
+      ],
+      "pi_ratio_mod2_rank": 0,
+      "pi_ratio_signed_coordinates": [
+        2,
+        2,
+        0
+      ],
+      "pi_ratio_sqrt": [
+        1,
+        -1,
+        -1
+      ],
+      "pi_ratio_sqrt_signed_coordinates": [
+        1,
+        1,
+        0
+      ],
+      "polynomial": [
+        1,
+        -3,
+        0,
+        1
+      ],
+      "relative_norm_kernel_tags": [
+        1,
+        4,
+        7
+      ],
+      "relative_norm_orbit": [
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "relative_norm_target_orbit": [
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "root_order": 9,
+      "subfield_generator_image": [
+        -1,
+        0,
+        0
+      ],
+      "unit_quotient_dimension": 2,
+      "wrong_sign_absolute_norms": [
+        -1,
+        -1,
+        -1
+      ],
+      "wrong_sign_signed_columns": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          1
+        ]
+      ]
+    },
+    {
+      "b_absolute_norms": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "b_orbit": [
+        [
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          -2,
+          0,
+          4,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          -2,
+          -7,
+          1,
+          14,
+          0,
+          -7,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          -16,
+          0,
+          20,
+          0,
+          -8,
+          0,
+          1
+        ],
+        [
+          2,
+          5,
+          -4,
+          -5,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          -2,
+          0,
+          16,
+          0,
+          -20,
+          0,
+          8,
+          0,
+          -1
+        ],
+        [
+          0,
+          -5,
+          0,
+          5,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          7,
+          0,
+          -14,
+          0,
+          7,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "b_signed_columns": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          -1,
+          1
+        ]
+      ],
+      "bnfcertify": 1,
+      "class_number": 1,
+      "degree": 9,
+      "fundamental_absolute_norms": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "fundamental_units": [
+        [
+          1,
+          3,
+          -9,
+          -1,
+          6,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -3,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          5,
+          -4,
+          -5,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          0,
+          -5,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          -2,
+          -7,
+          1,
+          14,
+          0,
+          -7,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          -16,
+          0,
+          20,
+          0,
+          -8,
+          0,
+          1
+        ],
+        [
+          -2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "layer": 2,
+      "mixed_layer_wrong_sign_target": [
+        0,
+        -3,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mod2_rank": 8,
+      "orbit_tags": [
+        1,
+        4,
+        16,
+        10,
+        13,
+        25,
+        19,
+        22,
+        7
+      ],
+      "pari": [
+        2,
+        15,
+        4
+      ],
+      "pi_ratio": [
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pi_ratio_mod2_rank": 0,
+      "pi_ratio_signed_coordinates": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "pi_ratio_sqrt": [
+        0,
+        -2,
+        -5,
+        4,
+        5,
+        -1,
+        -1,
+        0,
+        0
+      ],
+      "pi_ratio_sqrt_signed_coordinates": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "polynomial": [
+        1,
+        9,
+        0,
+        -30,
+        0,
+        27,
+        0,
+        -9,
+        0,
+        1
+      ],
+      "relative_norm_kernel_tags": [
+        1,
+        10,
+        19
+      ],
+      "relative_norm_orbit": [
+        [
+          0,
+          3,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          -2,
+          -3,
+          9,
+          1,
+          -6,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          -9,
+          0,
+          6,
+          0,
+          -1,
+          0,
+          0
+        ]
+      ],
+      "relative_norm_target_orbit": [
+        [
+          0,
+          3,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          -2,
+          -3,
+          9,
+          1,
+          -6,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          -9,
+          0,
+          6,
+          0,
+          -1,
+          0,
+          0
+        ]
+      ],
+      "root_order": 27,
+      "subfield_generator_image": [
+        0,
+        -3,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unit_quotient_dimension": 8,
+      "wrong_sign_absolute_norms": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "wrong_sign_signed_columns": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          -1,
+          0
+        ]
+      ]
+    }
+  ],
+  "pari_sha256": "df17445b037bc4331edadb5023853f3ebfaac26fc7ff1da03c9d03926ccce822",
+  "raw": {
+    "layer0": {
+      "layer0.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "layer0.gp": "b0c7892d86717560cf174b44261135647d5f4f1d4828937e66a75a4b697edfad",
+      "layer0.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "layer0.stdout": "c7328ea8f7a649a7ebd97c9ca0e485116574b52bd82bc38bb31893a04966bd74"
+    },
+    "layer1": {
+      "layer1.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "layer1.gp": "8265ee96ad460b662eb8c357b3a6e4788361d8bd54046a336b453cc8c47d245e",
+      "layer1.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "layer1.stdout": "a27d50ea5e777d99817bc6c0f05082526d908488c69713350ce53c502d8e1400"
+    },
+    "layer2": {
+      "layer2.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "layer2.gp": "3b176d6271874fa8e7401e54fc70d203d6c17fe5fbef3715a8c8f1e0b991f70d",
+      "layer2.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "layer2.stdout": "9d2b51dab7d88f0d13ecba47159f3857fef0f580f1dede6db0c80b2f446e1d6e"
+    }
+  },
+  "relative_norm_pairs": [
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      1
+    ]
+  ],
+  "schema": "coherent-mixed-unit-base/v1",
+  "scope": "Exact H0, H1, H2 base-field computation; contains no mixed-unit lifting assertion.",
+  "sources": {
+    "replay.py": "e0306fdff4dc39f262d5b750b058bb636b084f2179287891ee9ecce9caecd556",
+    "units.gp": "d3ce4092d1cec95515630dcdc9e2c2b184b11a3a3df37f2aa8c1c4ba01677433"
+  },
+  "status": "COHERENT_BASE_UNITS_VERIFIED"
+}

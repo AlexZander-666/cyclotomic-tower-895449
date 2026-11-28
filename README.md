@@ -208,3 +208,7 @@ The [standalone Python certificate](quadratic-unit-norm-index/README.md)
 proves class number one in the real cyclotomic degrees 1, 3, and 9 by
 Minkowski's bound and exact principal ideal norms. It also checks low-layer
 index examples and the finite augmentation-model trace controls.
+
+## Coherent mixed unit in the sextic and quadratic layers
+
+The standalone [coherent mixed-unit certificate](coherent-mixed-unit/README.md) checks the directed sextic unit, its two norms, and the first three real cyclotomic unit orbits. The standard-library replay uses the frozen certified input. An optional PARI/GP replay regenerates the three bottom-field transcripts and checks the sextic unit in the primitive field.

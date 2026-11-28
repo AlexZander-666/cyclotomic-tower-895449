@@ -1,0 +1,208 @@
+{
+  "controls": {
+    "gamma_twist_k1": {
+      "exact_horizontal_norm": [
+        "-2",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "matches_wanted_orientation": false
+    },
+    "inverse_horizontal_norm_rejected": true,
+    "sign_reversal_k1": "horizontal norm unchanged, downward norm -1"
+  },
+  "exit_code": 0,
+  "inputs": {
+    "bnf0": {
+      "bytes": 269,
+      "path": "opus/MOD4-895449-UNIVERSAL-NORMS/direct/evidence/layer0.stdout",
+      "sha256": "4e6e1b82faea65498d6c30d0b36a6c9985a18a6a3f5768167a73c5a83ccbb09a"
+    },
+    "bnf0_exit": {
+      "bytes": 2,
+      "path": "opus/MOD4-895449-UNIVERSAL-NORMS/direct/evidence/layer0.exit",
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "bnf1": {
+      "bytes": 2803,
+      "path": "opus/MOD4-895449-UNIVERSAL-NORMS/direct/evidence/layer1.stdout",
+      "sha256": "2941491fad2488acfa10244ca8aaa057eea313cf700a7470ea7f5890841b1280"
+    },
+    "bnf1_exit": {
+      "bytes": 2,
+      "path": "opus/MOD4-895449-UNIVERSAL-NORMS/direct/evidence/layer1.exit",
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "direct_W": {
+      "bytes": 205048,
+      "path": "opus/MOD4-895449-FULL-UNIT-NORMS/direct/evidence/final-receipt-v2.json",
+      "sha256": "6b58a75ca6f1e0573cd63314c3f4856c3e03b9e802dba2b4ac6ec8933497e582"
+    },
+    "gauss0": {
+      "bytes": 2256,
+      "path": "opus/MOD4-895449-PERIOD-UNITS/independent/evidence/n0.json.gz",
+      "sha256": "aadb737c07930bef9c7c1e92ae2f2ab47df1aea2953279ec3e8b4cf4aeb86a3e"
+    },
+    "gauss1": {
+      "bytes": 3623,
+      "path": "opus/MOD4-895449-PERIOD-UNITS/independent/evidence/n1.json.gz",
+      "sha256": "a5ec7bc442d8a647910b78476866a73bc71cc4331bde81aa010feda64c39054b"
+    },
+    "independent_W": {
+      "bytes": 46548,
+      "path": "opus/MOD4-895449-FULL-UNIT-NORMS/independent/evidence/receipt.json",
+      "sha256": "a72f8863aecdc3d05dfc80cbf447e5c6dee3d443089ddc1060ea9d9fc8c39d6e"
+    },
+    "mathematics": {
+      "bytes": 3832,
+      "path": "opus/MOD4-895449-COHERENT-MIXED-UNIT/math/RESULT.md",
+      "sha256": "dc538bbe31b23276698d978c11a80cebb6b6b0a8ef700e512be455122fb6df42"
+    },
+    "rational_ring_source": {
+      "bytes": 6809,
+      "path": "opus/MOD4-895449-UNIVERSAL-NORMS/independent/field.py",
+      "sha256": "959a1151be0989cc236917577cee64b713109f0e6db228958795ada53356e22b"
+    },
+    "signed_actions": {
+      "bytes": 7865,
+      "path": "opus/MOD4-895449-UNIVERSAL-NORMS/independent/evidence/receipt.json",
+      "sha256": "7d2e3b9ac924bcde90e1c70ffab8ac0b24716d28cba63d5bb45aab6d8a537d24"
+    },
+    "verifier": {
+      "bytes": 12206,
+      "path": "opus/MOD4-895449-COHERENT-MIXED-UNIT/direct/verify.py",
+      "sha256": "29c4ce7434fc927ee7f2f07b331dc5c299dbbcb96a2d834b7ba2558ee2909fd2"
+    },
+    "watcher": {
+      "bytes": 815,
+      "path": "opus/MOD4-895449-COHERENT-MIXED-UNIT/direct/watch.sh",
+      "sha256": "ff71970ccae15e76e095ae7acd735417d19e1a901e386024e45d60d9985d81c4"
+    }
+  },
+  "k0": {
+    "W_base_basis_exponent": 0,
+    "exact_w0_in_1_sqrt_f": [
+      "1",
+      "0"
+    ],
+    "oriented_U0_identity": "U_(0,0) = -epsilon_0^27",
+    "quadratic_norm": "+1",
+    "unit_sign": 1,
+    "w0": "+1",
+    "w0_fundamental_exponent": 0
+  },
+  "k1": {
+    "V_ratio_direct_coordinates": [
+      -2,
+      0,
+      3
+    ],
+    "V_ratio_independent_coordinates": [
+      -3,
+      15,
+      4
+    ],
+    "V_ratio_sign": -1,
+    "W_direct_coordinates": [
+      0,
+      -4,
+      2,
+      -3,
+      0
+    ],
+    "W_independent_coordinates": [
+      -4,
+      0,
+      39,
+      15,
+      4
+    ],
+    "exact_w1": [
+      "-17623168079953308724104276384965615654580879731441269129613881777319024572740682101916418429079166498522110222684281275963929049207891186696987869966145820514385133762582844419336627947357637426728877196660958658679/2",
+      "20683399101755216664598877218283840358734882379948520339933668989280579248586862250380809500022828263425072334909949901091040000212381039128704809324207076621050072232269268685362938600177211629445898722279024464076",
+      "13500129977799981759757868339866685985764983692042167901721598680688259654423070724597061767851395040686535028735488339094214813303795469951488190212596677982806237596868624857634177902623959111362891078408312448360",
+      "-18623596576584117817744965332778385870337576173401390754702138371245586225078503781779658434099617055401821563163592398667261928982920468601351651387592746839400281434221441567420538550437166032616044188566709411/2",
+      "21857550183712032525644478015725985060386409583732243309163604872624340410975644731861930446793088143077511540063452188739410713775487966966274565417347328314775703176777527011794123782246653258327906625977266842",
+      "14266502668381886305424801908575955973253639327817700052556338681625797557424689113728004246395092392935146393902143515191370479049780696500729837852231287295062866370055393046153563561777146197522230800496065837"
+    ],
+    "exact_w1_basis": [
+      "1",
+      "t_1",
+      "t_1^2",
+      "sqrt(895449)",
+      "sqrt(895449)*t_1",
+      "sqrt(895449)*t_1^2"
+    ],
+    "fundamental_exponents": [
+      0,
+      -4,
+      -9,
+      -9,
+      0
+    ],
+    "integral_w1_coordinates": [
+      18169454708574837443761621366099801425228189027794766533908494864539378220473490271899348141887466455853845564122613549375415992010037245395781661592109779507249482720422827440291444973720763799982607118979436790412,
+      -13470681380100939581012004185743809971617464512202521115155827809624636771158544124247065911204203956793315152049263578231927362355294274714056370919614214613471749056885125196656743218621242951043757495956853980513,
+      7219393176807328823672078158341456314003538736817902381573790252146569732132191859629337666864621403274549964108427157700755968101410837840683623514879977253853673204947476747786708384897276317538857781297185348395,
+      72248105704187837662138559848603882067280097823099886723439887108500275936800667691179869386376361072025315867931191407861562385650537326934008806539157231219677139093665840115895374688047598911700274852946665358,
+      -13350910306103480170410251602851853772241738143806313591898144981254509407747466991188156091994193285585562495481669683286660488648146852070370220574230492550700059126666518161026006682615278273433109950029729664,
+      38442414096943427403954242301525438022676981137869409455523216355257604004620252673132358551480752516338764012444981662098219987216202317401567700021332402340851184046000130617193715696671418757472879013417553937
+    ],
+    "norm_and_inverse_exact": true,
+    "orbit_on_quadratic_norm_classes_free_then_torsion": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "orbit_signed_exponent_representatives": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        -1,
+        -1,
+        1
+      ]
+    ],
+    "quadratic_norm": "-t_1",
+    "quadratic_norm_exact": [
+      "0",
+      "-1",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "unit_sign": 1
+  },
+  "scope": {
+    "exact_explicit_layers": [
+      0,
+      1
+    ],
+    "higher_coherent_lifts": "Paper existence theorem with prescribed start. No higher coordinates computed."
+  },
+  "status": "EXACT_COHERENT_MIXED_UNIT_VERIFIED"
+}
