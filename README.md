@@ -194,3 +194,10 @@ The [full-unit supplement](full-unit-norms/README.md) gives the positive
 cyclotomic orbit, the index-four mixed quotient in the sextic integral
 lattice, and the resulting full-unit Tate groups. The verifier replays
 the unchanged v1.17.0 inputs before the two full-lattice calculations.
+
+## Lean quotient trace
+
+The [Lean supplement](tate-quotient-lean/README.md) verifies the
+additive-group identities and the kernel and cokernel of the quotient
+trace used in Tate descent, including the three-power geometric sum.
+It builds and replays independently of the arithmetic data.
