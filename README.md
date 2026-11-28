@@ -87,3 +87,11 @@ The [fixed-3-torsion supplement](probe-minimum/README.md) replays the same three
 ```sh
 python3 -I -B -S probe-minimum/verify.py --output "$(mktemp -d)"
 ```
+
+## Split-prime success densities (v1.5.0)
+
+The [density supplement](probe-density/README.md) identifies the true Kummer group orders and gives two exact densities among primes splitting in the common cyclotomic field. The verification replays the finite group computations used with Chebotarev.
+
+```sh
+python3 -I -B -S probe-density/verify.py --output "$(mktemp -d)"
+```
