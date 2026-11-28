@@ -1,0 +1,461 @@
+{
+  "field_element_norm_witness": {
+    "absolute_trace": "22760699969493/83521",
+    "absolute_trace_denominator": 83521,
+    "denominator_in_integral_basis": 83521,
+    "element_in_tower_basis": [
+      [
+        "1904213530425/167042",
+        "-106626267083/167042"
+      ],
+      [
+        "-5583624979579/167042",
+        "312454766471/167042"
+      ],
+      [
+        "2841343229703/167042",
+        "-158061574513/167042"
+      ]
+    ],
+    "integral_basis_coordinates": [
+      "3582075286861/83521",
+      "4135287508662/83521",
+      "-3106101447538/83521",
+      "-154393191958/83521",
+      "-628577915497/83521",
+      "-422749416109/83521"
+    ],
+    "target_in_quadratic_power_basis": [
+      "215",
+      "12"
+    ]
+  },
+  "fields": {
+    "quadratic_integral_basis": [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "-1/2",
+        "1/2"
+      ]
+    ],
+    "quadratic_polynomial": [
+      "-321",
+      "0",
+      "1"
+    ],
+    "sextic_integral_basis": [
+      [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "18540223105/231922491",
+        "1208260/231922491",
+        "-117319099/231922491",
+        "-2150/231922491",
+        "181048/231922491",
+        "2/231922491"
+      ],
+      [
+        "6179729185/77307497",
+        "-205488772/231922491",
+        "-39107294/77307497",
+        "305300/77307497",
+        "181049/231922491",
+        "-284/77307497"
+      ],
+      [
+        "-74386988683/695767473",
+        "18742083257/1391534946",
+        "350895833/695767473",
+        "-118228553/1391534946",
+        "-724405/1391534946",
+        "90947/695767473"
+      ],
+      [
+        "-102641036161/1391534946",
+        "-18131054111/1391534946",
+        "262996831/695767473",
+        "57745264/695767473",
+        "-316729/695767473",
+        "-179347/1391534946"
+      ],
+      [
+        "-232958041/463844982",
+        "-438619523/463844982",
+        "-2783/463844982",
+        "459025/231922491",
+        "1/463844982",
+        "-427/231922491"
+      ]
+    ],
+    "sextic_polynomial": [
+      "-32460803",
+      "1920",
+      "309132",
+      "2",
+      "-969",
+      "0",
+      "1"
+    ]
+  },
+  "first_generator_tower_basis": [
+    [
+      "24",
+      "-4/3"
+    ],
+    [
+      "-60",
+      "10/3"
+    ],
+    [
+      "-77/2",
+      "13/6"
+    ]
+  ],
+  "first_index": 3,
+  "first_prime": 107,
+  "independent_nonprincipal_norm_control": {
+    "norm_equation_solutions": 0,
+    "possible_a_squares_for_0_le_b_le_3": [
+      -8,
+      8,
+      313,
+      329,
+      1276,
+      1292,
+      2881,
+      2897
+    ]
+  },
+  "pari_version": [
+    2,
+    15,
+    4
+  ],
+  "principal_generators": [
+    {
+      "extended_HNF": [
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "generator_sextic_integral_basis": [
+        -50,
+        16,
+        -59,
+        -11,
+        2,
+        6
+      ],
+      "relative_norm": [
+        "-197/2",
+        "11/2"
+      ],
+      "source_HNF": [
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "source_coordinates": [
+        1
+      ]
+    },
+    {
+      "extended_HNF": [
+        [
+          4,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          4,
+          0,
+          2,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          1,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "generator_sextic_integral_basis": [
+        533,
+        -162,
+        628,
+        118,
+        -22,
+        -63
+      ],
+      "relative_norm": [
+        "38825/2",
+        "-2167/2"
+      ],
+      "source_HNF": [
+        [
+          4,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "source_coordinates": [
+        2
+      ]
+    }
+  ],
+  "quadratic_scan": {
+    "below_first": 13,
+    "count": 14,
+    "eligible_three_class_candidates": [
+      107
+    ],
+    "rows": [
+      {
+        "class_invariants": [],
+        "discriminant": 21,
+        "h": 1,
+        "s": 7
+      },
+      {
+        "class_invariants": [],
+        "discriminant": 33,
+        "h": 1,
+        "s": 11
+      },
+      {
+        "class_invariants": [],
+        "discriminant": 57,
+        "h": 1,
+        "s": 19
+      },
+      {
+        "class_invariants": [],
+        "discriminant": 69,
+        "h": 1,
+        "s": 23
+      },
+      {
+        "class_invariants": [],
+        "discriminant": 93,
+        "h": 1,
+        "s": 31
+      },
+      {
+        "class_invariants": [],
+        "discriminant": 129,
+        "h": 1,
+        "s": 43
+      },
+      {
+        "class_invariants": [],
+        "discriminant": 141,
+        "h": 1,
+        "s": 47
+      },
+      {
+        "class_invariants": [],
+        "discriminant": 177,
+        "h": 1,
+        "s": 59
+      },
+      {
+        "class_invariants": [],
+        "discriminant": 201,
+        "h": 1,
+        "s": 67
+      },
+      {
+        "class_invariants": [],
+        "discriminant": 213,
+        "h": 1,
+        "s": 71
+      },
+      {
+        "class_invariants": [],
+        "discriminant": 237,
+        "h": 1,
+        "s": 79
+      },
+      {
+        "class_invariants": [],
+        "discriminant": 249,
+        "h": 1,
+        "s": 83
+      },
+      {
+        "class_invariants": [],
+        "discriminant": 309,
+        "h": 1,
+        "s": 103
+      },
+      {
+        "class_invariants": [
+          3
+        ],
+        "discriminant": 321,
+        "h": 3,
+        "s": 107
+      }
+    ],
+    "strict_upper_bound": 108
+  },
+  "short_field_element_norm_witness": {
+    "absolute_trace": "654/323",
+    "absolute_trace_denominator": 323,
+    "denominator_in_integral_basis": 323,
+    "element_in_tower_basis": [
+      [
+        "-1175/323",
+        "-64/323"
+      ],
+      [
+        "-642/323",
+        "-2/19"
+      ],
+      [
+        "642/323",
+        "36/323"
+      ]
+    ],
+    "expression": "(15-3*t+sqrt(321))/(15-3*t-sqrt(321))",
+    "integral_basis_coordinates": [
+      "117/323",
+      "1282/323",
+      "-536/323",
+      "-4/323",
+      "212/323",
+      "16/323"
+    ],
+    "target_in_quadratic_power_basis": [
+      "215",
+      "12"
+    ]
+  },
+  "tested_three_torsion": [
+    [
+      107,
+      [
+        1
+      ],
+      [
+        0
+      ]
+    ],
+    [
+      107,
+      [
+        2
+      ],
+      [
+        0
+      ]
+    ]
+  ],
+  "transfers_tested": [
+    [
+      107,
+      3,
+      [
+        3
+      ],
+      [
+        [
+          0
+        ]
+      ]
+    ]
+  ]
+}

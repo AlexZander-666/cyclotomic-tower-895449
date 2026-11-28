@@ -260,3 +260,9 @@ lifts for 7 and two exhaustive finite coefficient checks.
 The [unit-orbit supplement](unit-orbit-index/README.md) replays eight residue-rank
 certificates, six exact unit-lattice index computations, and a finite full-unit
 norm comparison for discriminant 895449.
+
+## First cubic unit-norm obstruction
+
+The [finite first-obstruction replay](first-unit-norm-defect/README.md)
+certifies the eligible prime prefix through 107 and verifies the unit norm
+lattice, ideal extension, and nonintegral field-norm witness at 107.
