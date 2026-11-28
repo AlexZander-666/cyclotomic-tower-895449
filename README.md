@@ -234,3 +234,10 @@ The [degree-nine matrix supplement](degree-nine-hilbert/README.md)
 replays two directed finite reciprocity computations, checks the
 diagonal correction and verifies the rank on the missing
 character constituent at 379.
+
+## Conductor-nine character prefixes
+
+The [ordered-prefix replay](norm-character-prefix/README.md) compares
+two finite-field methods for all 226 tested primes and verifies the
+first missing conductor-nine component in each stated splitting
+family, as well as the finite even-parity model counts.

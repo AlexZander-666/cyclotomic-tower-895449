@@ -1,0 +1,2239 @@
+{
+  "H2_prefix_through_first_phi9": [
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 2,
+      "minus_t_nonsquare_bits": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 7,
+      "roots": [
+        17,
+        84,
+        62,
+        98,
+        33,
+        73,
+        99,
+        97,
+        79
+      ],
+      "s": 107,
+      "seed": {
+        "extension_degree": 2,
+        "root": [
+          31,
+          18
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 3,
+      "minus_t_nonsquare_bits": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 7,
+      "roots": [
+        12,
+        113,
+        36,
+        98,
+        60,
+        142,
+        53,
+        153,
+        148
+      ],
+      "s": 163,
+      "seed": {
+        "extension_degree": 1,
+        "root": [
+          64
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 2,
+      "minus_t_nonsquare_bits": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 0,
+      "roots": [
+        80,
+        123,
+        231,
+        240,
+        176,
+        165,
+        222,
+        243,
+        146
+      ],
+      "s": 271,
+      "seed": {
+        "extension_degree": 1,
+        "root": [
+          211
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 2,
+      "minus_t_nonsquare_bits": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "missing_components": [
+        1
+      ],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 7,
+      "roots": [
+        22,
+        374,
+        148,
+        334,
+        85,
+        103,
+        23,
+        299,
+        128
+      ],
+      "s": 379,
+      "seed": {
+        "extension_degree": 1,
+        "root": [
+          87
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 2,
+      "minus_t_nonsquare_bits": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 1,
+      "roots": [
+        28,
+        364,
+        295,
+        226,
+        106,
+        351,
+        177,
+        392,
+        216
+      ],
+      "s": 431,
+      "seed": {
+        "extension_degree": 2,
+        "root": [
+          108,
+          336
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 4,
+      "minus_t_nonsquare_bits": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 3,
+      "roots": [
+        17,
+        64,
+        242,
+        272,
+        301,
+        287,
+        198,
+        122,
+        445
+      ],
+      "s": 487,
+      "seed": {
+        "extension_degree": 1,
+        "root": [
+          138
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 3,
+      "minus_t_nonsquare_bits": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 1,
+      "roots": [
+        49,
+        134,
+        362,
+        113,
+        165,
+        458,
+        485,
+        348,
+        474
+      ],
+      "s": 647,
+      "seed": {
+        "extension_degree": 2,
+        "root": [
+          237,
+          636
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 3,
+      "minus_t_nonsquare_bits": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 6,
+      "roots": [
+        22,
+        376,
+        285,
+        529,
+        312,
+        482,
+        260,
+        123,
+        44
+      ],
+      "s": 811,
+      "seed": {
+        "extension_degree": 1,
+        "root": [
+          480
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 2,
+      "minus_t_nonsquare_bits": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 3,
+      "roots": [
+        148,
+        778,
+        788,
+        396,
+        503,
+        327,
+        319,
+        445,
+        611
+      ],
+      "s": 863,
+      "seed": {
+        "extension_degree": 2,
+        "root": [
+          591,
+          672
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 2,
+      "minus_t_nonsquare_bits": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 5,
+      "roots": [
+        11,
+        374,
+        591,
+        722,
+        486,
+        119,
+        186,
+        59,
+        209
+      ],
+      "s": 919,
+      "seed": {
+        "extension_degree": 1,
+        "root": [
+          701
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 4,
+      "minus_t_nonsquare_bits": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "missing_components": [
+        1
+      ],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 4,
+      "roots": [
+        46,
+        452,
+        244,
+        533,
+        216,
+        172,
+        392,
+        303,
+        555
+      ],
+      "s": 971,
+      "seed": {
+        "extension_degree": 2,
+        "root": [
+          86,
+          857
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 2,
+      "minus_t_nonsquare_bits": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 7,
+      "roots": [
+        212,
+        780,
+        394,
+        321,
+        670,
+        1023,
+        654,
+        924,
+        957
+      ],
+      "s": 1187,
+      "seed": {
+        "extension_degree": 2,
+        "root": [
+          197,
+          216
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 5,
+      "minus_t_nonsquare_bits": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 2,
+      "roots": [
+        65,
+        370,
+        224,
+        183,
+        521,
+        1305,
+        1211,
+        568,
+        1389
+      ],
+      "s": 1459,
+      "seed": {
+        "extension_degree": 1,
+        "root": [
+          1080
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 2,
+      "minus_t_nonsquare_bits": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 6,
+      "roots": [
+        378,
+        1377,
+        1462,
+        1311,
+        757,
+        848,
+        1333,
+        888,
+        712
+      ],
+      "s": 1511,
+      "seed": {
+        "extension_degree": 2,
+        "root": [
+          1411,
+          1451
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 2,
+      "minus_t_nonsquare_bits": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 5,
+      "roots": [
+        118,
+        1419,
+        1294,
+        1485,
+        837,
+        1386,
+        1531,
+        878,
+        454
+      ],
+      "s": 1567,
+      "seed": {
+        "extension_degree": 1,
+        "root": [
+          1400
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 3,
+      "minus_t_nonsquare_bits": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "missing_components": [
+        1
+      ],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 3,
+      "roots": [
+        79,
+        1121,
+        1216,
+        1245,
+        1610,
+        1382,
+        295,
+        507,
+        640
+      ],
+      "s": 1619,
+      "seed": {
+        "extension_degree": 2,
+        "root": [
+          957,
+          1214
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 3,
+      "minus_t_nonsquare_bits": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 5,
+      "roots": [
+        226,
+        1295,
+        395,
+        554,
+        1369,
+        1150,
+        1003,
+        902,
+        238
+      ],
+      "s": 1783,
+      "seed": {
+        "extension_degree": 1,
+        "root": [
+          1071
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 2,
+      "minus_t_nonsquare_bits": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 1,
+      "roots": [
+        240,
+        1196,
+        1276,
+        630,
+        1814,
+        1626,
+        1129,
+        988,
+        1096
+      ],
+      "s": 1999,
+      "seed": {
+        "extension_degree": 1,
+        "root": [
+          920
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 3,
+      "minus_t_nonsquare_bits": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 8,
+      "roots": [
+        904,
+        2125,
+        1404,
+        1604,
+        1218,
+        1094,
+        2026,
+        1191,
+        2036
+      ],
+      "s": 2267,
+      "seed": {
+        "extension_degree": 2,
+        "root": [
+          2196,
+          237
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 2,
+      "minus_t_nonsquare_bits": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 5,
+      "roots": [
+        161,
+        549,
+        2138,
+        581,
+        1148,
+        529,
+        1797,
+        842,
+        2411
+      ],
+      "s": 2539,
+      "seed": {
+        "extension_degree": 1,
+        "root": [
+          684
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 3,
+      "minus_t_nonsquare_bits": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "missing_components": [
+        1
+      ],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 7,
+      "roots": [
+        548,
+        2330,
+        2169,
+        1290,
+        958,
+        2337,
+        753,
+        1894,
+        676
+      ],
+      "s": 2591,
+      "seed": {
+        "extension_degree": 2,
+        "root": [
+          2380,
+          506
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 2,
+      "minus_t_nonsquare_bits": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 0,
+      "roots": [
+        136,
+        1223,
+        465,
+        2339,
+        2255,
+        2612,
+        172,
+        1816,
+        2217
+      ],
+      "s": 2647,
+      "seed": {
+        "extension_degree": 1,
+        "root": [
+          2152
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 2,
+      "minus_t_nonsquare_bits": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "missing_components": [
+        1
+      ],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 7,
+      "roots": [
+        150,
+        338,
+        1443,
+        1665,
+        1043,
+        906,
+        884,
+        1318,
+        350
+      ],
+      "s": 2699,
+      "seed": {
+        "extension_degree": 2,
+        "root": [
+          2071,
+          2456
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 2,
+      "minus_t_nonsquare_bits": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 0,
+      "roots": [
+        26,
+        2682,
+        2603,
+        2614,
+        1533,
+        674,
+        331,
+        1727,
+        2665
+      ],
+      "s": 2971,
+      "seed": {
+        "extension_degree": 1,
+        "root": [
+          1379
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 2,
+      "minus_t_nonsquare_bits": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 2,
+      "roots": [
+        374,
+        794,
+        1798,
+        999,
+        1014,
+        816,
+        1650,
+        1215,
+        409
+      ],
+      "s": 3023,
+      "seed": {
+        "extension_degree": 2,
+        "root": [
+          2119,
+          2952
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 3,
+      "minus_t_nonsquare_bits": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 7,
+      "roots": [
+        18,
+        2075,
+        3051,
+        1880,
+        222,
+        322,
+        1181,
+        782,
+        2785
+      ],
+      "s": 3079,
+      "seed": {
+        "extension_degree": 1,
+        "root": [
+          668
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 2,
+      "minus_t_nonsquare_bits": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 3,
+      "roots": [
+        358,
+        3007,
+        1513,
+        2301,
+        2466,
+        682,
+        528,
+        901,
+        992
+      ],
+      "s": 3187,
+      "seed": {
+        "extension_degree": 1,
+        "root": [
+          781
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 2,
+      "minus_t_nonsquare_bits": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 3,
+      "roots": [
+        377,
+        1967,
+        2023,
+        3015,
+        2234,
+        1553,
+        3302,
+        2493,
+        3118
+      ],
+      "s": 3347,
+      "seed": {
+        "extension_degree": 2,
+        "root": [
+          1651,
+          1947
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 2,
+      "minus_t_nonsquare_bits": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "missing_components": [
+        1
+      ],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 1,
+      "roots": [
+        23,
+        358,
+        986,
+        1722,
+        3506,
+        527,
+        1766,
+        3158,
+        1998
+      ],
+      "s": 3511,
+      "seed": {
+        "extension_degree": 1,
+        "root": [
+          2636
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 2,
+      "minus_t_nonsquare_bits": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 3,
+      "roots": [
+        430,
+        3628,
+        1048,
+        1394,
+        3041,
+        1348,
+        1847,
+        673,
+        1275
+      ],
+      "s": 3671,
+      "seed": {
+        "extension_degree": 2,
+        "root": [
+          2759,
+          2578
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 3,
+      "minus_t_nonsquare_bits": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 5,
+      "roots": [
+        225,
+        2927,
+        2103,
+        821,
+        2142,
+        2172,
+        2681,
+        2385,
+        3179
+      ],
+      "s": 3727,
+      "seed": {
+        "extension_degree": 1,
+        "root": [
+          2112
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 2,
+      "minus_t_nonsquare_bits": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "missing_components": [
+        1
+      ],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 1,
+      "roots": [
+        718,
+        3500,
+        1429,
+        802,
+        2679,
+        1578,
+        2259,
+        1379,
+        772
+      ],
+      "s": 3779,
+      "seed": {
+        "extension_degree": 2,
+        "root": [
+          386,
+          2663
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 2,
+      "minus_t_nonsquare_bits": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 2,
+      "roots": [
+        482,
+        648,
+        1740,
+        1517,
+        3921,
+        3628,
+        1944,
+        3317,
+        2518
+      ],
+      "s": 3943,
+      "seed": {
+        "extension_degree": 1,
+        "root": [
+          2387
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 3,
+      "minus_t_nonsquare_bits": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "missing_components": [
+        1
+      ],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 3,
+      "roots": [
+        922,
+        1435,
+        3497,
+        1814,
+        3578,
+        3423,
+        1315,
+        3089,
+        1182
+      ],
+      "s": 4051,
+      "seed": {
+        "extension_degree": 1,
+        "root": [
+          3498
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 2,
+      "minus_t_nonsquare_bits": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 4,
+      "roots": [
+        531,
+        3941,
+        3482,
+        1855,
+        3540,
+        3306,
+        1773,
+        837,
+        1530
+      ],
+      "s": 4159,
+      "seed": {
+        "extension_degree": 1,
+        "root": [
+          3125
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 3,
+      "minus_t_nonsquare_bits": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 2,
+      "roots": [
+        968,
+        2390,
+        3670,
+        1261,
+        3912,
+        2180,
+        1982,
+        2120,
+        2572
+      ],
+      "s": 4211,
+      "seed": {
+        "extension_degree": 2,
+        "root": [
+          1060,
+          332
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 2,
+      "minus_t_nonsquare_bits": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 2,
+      "roots": [
+        8,
+        3842,
+        3427,
+        1549,
+        1774,
+        62,
+        2926,
+        3350,
+        994
+      ],
+      "s": 4483,
+      "seed": {
+        "extension_degree": 1,
+        "root": [
+          2891
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 2,
+      "minus_t_nonsquare_bits": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 2,
+      "roots": [
+        246,
+        1909,
+        286,
+        729,
+        3526,
+        831,
+        3616,
+        3747,
+        3474
+      ],
+      "s": 4591,
+      "seed": {
+        "extension_degree": 1,
+        "root": [
+          4381
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 2,
+      "minus_t_nonsquare_bits": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 2,
+      "roots": [
+        372,
+        2651,
+        2975,
+        1331,
+        927,
+        3735,
+        2940,
+        1065,
+        2576
+      ],
+      "s": 4643,
+      "seed": {
+        "extension_degree": 2,
+        "root": [
+          2854,
+          3160
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 2,
+      "minus_t_nonsquare_bits": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "missing_components": [
+        1
+      ],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 8,
+      "roots": [
+        192,
+        2038,
+        382,
+        3491,
+        4072,
+        3605,
+        1068,
+        3392,
+        764
+      ],
+      "s": 4751,
+      "seed": {
+        "extension_degree": 2,
+        "root": [
+          1019,
+          3979
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 2,
+      "minus_t_nonsquare_bits": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 1,
+      "roots": [
+        287,
+        1694,
+        350,
+        1005,
+        4950,
+        2895,
+        3675,
+        3290,
+        1722
+      ],
+      "s": 4967,
+      "seed": {
+        "extension_degree": 2,
+        "root": [
+          861,
+          3986
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 3,
+      "minus_t_nonsquare_bits": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 5,
+      "roots": [
+        137,
+        2596,
+        1613,
+        1515,
+        2574,
+        3698,
+        3371,
+        4876,
+        4735
+      ],
+      "s": 5023,
+      "seed": {
+        "extension_degree": 1,
+        "root": [
+          2635
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 4,
+      "minus_t_nonsquare_bits": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 5,
+      "roots": [
+        1142,
+        4725,
+        3871,
+        2307,
+        3624,
+        4841,
+        1898,
+        2345,
+        1982
+      ],
+      "s": 5347,
+      "seed": {
+        "extension_degree": 1,
+        "root": [
+          2828
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 2,
+      "minus_t_nonsquare_bits": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 3,
+      "roots": [
+        573,
+        3731,
+        4525,
+        3089,
+        4452,
+        4387,
+        1737,
+        2615,
+        1886
+      ],
+      "s": 5399,
+      "seed": {
+        "extension_degree": 2,
+        "root": [
+          3568,
+          1762
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 3,
+      "minus_t_nonsquare_bits": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 5,
+      "roots": [
+        439,
+        674,
+        4237,
+        2368,
+        5486,
+        5481,
+        2700,
+        4854,
+        1296
+      ],
+      "s": 5507,
+      "seed": {
+        "extension_degree": 2,
+        "root": [
+          2743,
+          1796
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 2,
+      "minus_t_nonsquare_bits": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 4,
+      "roots": [
+        810,
+        1634,
+        3912,
+        5039,
+        4000,
+        5227,
+        5277,
+        5492,
+        1987
+      ],
+      "s": 5563,
+      "seed": {
+        "extension_degree": 1,
+        "root": [
+          1139
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 2,
+      "minus_t_nonsquare_bits": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "missing_components": [
+        1
+      ],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 5,
+      "roots": [
+        3,
+        47,
+        4929,
+        3569,
+        5609,
+        7,
+        2207,
+        123,
+        843
+      ],
+      "s": 5779,
+      "seed": {
+        "extension_degree": 1,
+        "root": [
+          2804
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 2,
+      "minus_t_nonsquare_bits": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 7,
+      "roots": [
+        67,
+        5896,
+        2421,
+        4025,
+        597,
+        4487,
+        1847,
+        5385,
+        4970
+      ],
+      "s": 5939,
+      "seed": {
+        "extension_degree": 2,
+        "root": [
+          4180,
+          5805
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 2,
+      "minus_t_nonsquare_bits": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "missing_components": [
+        1
+      ],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 8,
+      "roots": [
+        240,
+        274,
+        5171,
+        3297,
+        321,
+        3175,
+        2510,
+        5452,
+        3748
+      ],
+      "s": 6047,
+      "seed": {
+        "extension_degree": 2,
+        "root": [
+          137,
+          3150
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 2,
+      "minus_t_nonsquare_bits": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 3,
+      "roots": [
+        398,
+        2013,
+        1299,
+        3218,
+        6191,
+        3127,
+        2595,
+        4218,
+        1785
+      ],
+      "s": 6211,
+      "seed": {
+        "extension_degree": 1,
+        "root": [
+          313
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 2,
+      "minus_t_nonsquare_bits": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 6,
+      "roots": [
+        865,
+        6216,
+        4496,
+        3191,
+        2997,
+        2926,
+        2207,
+        3313,
+        5104
+      ],
+      "s": 6263,
+      "seed": {
+        "extension_degree": 2,
+        "root": [
+          4727,
+          4432
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 2,
+      "minus_t_nonsquare_bits": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 5,
+      "roots": [
+        1833,
+        6141,
+        2087,
+        6351,
+        2225,
+        4993,
+        4670,
+        4488,
+        5774
+      ],
+      "s": 6427,
+      "seed": {
+        "extension_degree": 1,
+        "root": [
+          1264
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 4,
+      "minus_t_nonsquare_bits": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 2,
+      "roots": [
+        970,
+        2740,
+        1250,
+        1944,
+        6255,
+        2084,
+        3889,
+        4611,
+        3469
+      ],
+      "s": 6803,
+      "seed": {
+        "extension_degree": 2,
+        "root": [
+          5707,
+          54
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 2,
+      "minus_t_nonsquare_bits": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "missing_components": [],
+      "missing_phi9": false,
+      "orbit_rotation_to_smallest_root": 7,
+      "roots": [
+        798,
+        5647,
+        1210,
+        4860,
+        2298,
+        990,
+        1253,
+        5877,
+        4711
+      ],
+      "s": 6911,
+      "seed": {
+        "extension_degree": 2,
+        "root": [
+          605,
+          539
+        ]
+      }
+    },
+    {
+      "evaluated_layer": 2,
+      "last_split_layer": 3,
+      "minus_t_nonsquare_bits": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "missing_components": [
+        2
+      ],
+      "missing_phi9": true,
+      "orbit_rotation_to_smallest_root": 6,
+      "roots": [
+        169,
+        3723,
+        2086,
+        3434,
+        6225,
+        691,
+        3364,
+        3986,
+        4190
+      ],
+      "s": 6967,
+      "seed": {
+        "extension_degree": 1,
+        "root": [
+          1510
+        ]
+      }
+    }
+  ],
+  "finite_orbits": [
+    {
+      "degree": 1,
+      "depth": 0,
+      "masks": [
+        {
+          "finite_fraction": [
+            1,
+            1
+          ],
+          "missing": [],
+          "orbit_count": 1,
+          "weighted_element_count": 1
+        }
+      ]
+    },
+    {
+      "degree": 3,
+      "depth": 1,
+      "masks": [
+        {
+          "finite_fraction": [
+            3,
+            4
+          ],
+          "missing": [],
+          "orbit_count": 1,
+          "weighted_element_count": 3
+        },
+        {
+          "finite_fraction": [
+            1,
+            4
+          ],
+          "missing": [
+            1
+          ],
+          "orbit_count": 1,
+          "weighted_element_count": 1
+        }
+      ]
+    },
+    {
+      "degree": 9,
+      "depth": 2,
+      "masks": [
+        {
+          "finite_fraction": [
+            189,
+            256
+          ],
+          "missing": [],
+          "orbit_count": 21,
+          "weighted_element_count": 189
+        },
+        {
+          "finite_fraction": [
+            63,
+            256
+          ],
+          "missing": [
+            1
+          ],
+          "orbit_count": 7,
+          "weighted_element_count": 63
+        },
+        {
+          "finite_fraction": [
+            1,
+            256
+          ],
+          "missing": [
+            1,
+            2
+          ],
+          "orbit_count": 1,
+          "weighted_element_count": 1
+        },
+        {
+          "finite_fraction": [
+            3,
+            256
+          ],
+          "missing": [
+            2
+          ],
+          "orbit_count": 1,
+          "weighted_element_count": 3
+        }
+      ]
+    }
+  ],
+  "first_exact_a2_phi9": {
+    "evaluated_layer": 2,
+    "last_split_layer": 2,
+    "minus_t_nonsquare_bits": [
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "missing_components": [
+      2
+    ],
+    "missing_phi9": true,
+    "orbit_rotation_to_smallest_root": 5,
+    "roots": [
+      6203,
+      14928,
+      22045,
+      15498,
+      28494,
+      32387,
+      15990,
+      31960,
+      20950
+    ],
+    "s": 37691,
+    "seed": {
+      "extension_degree": 2,
+      "root": [
+        14247,
+        24940
+      ]
+    }
+  },
+  "first_phi9_top_layer": {
+    "evaluated_layer": 3,
+    "last_split_layer": 3,
+    "minus_t_nonsquare_bits": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "missing_components": [
+      2
+    ],
+    "missing_phi9": true,
+    "orbit_rotation_to_smallest_root": 17,
+    "roots": [
+      305,
+      6748,
+      1200,
+      3547,
+      6755,
+      1293,
+      5518,
+      1382,
+      2683,
+      3522,
+      452,
+      3235,
+      2456,
+      5603,
+      2452,
+      6157,
+      4796,
+      5772,
+      3140,
+      6734,
+      2532,
+      964,
+      1576,
+      3222,
+      2259,
+      789,
+      5479
+    ],
+    "s": 6967,
+    "seed": {
+      "extension_degree": 1,
+      "root": [
+        5408
+      ]
+    }
+  }
+}
