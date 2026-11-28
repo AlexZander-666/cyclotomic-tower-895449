@@ -61,3 +61,13 @@ $$\ker(j_0^3)=\langle[P^3Q]\rangle.$$
 The verifier ties `data/low-bridge.gp` to the frozen ideal HNFs and algebraic embeddings, then recomputes the actual low-layer ideal extensions and norms with exact principal-ideal checks. In these coordinates $j_0^1(3,1)=(18,6,0)$, which generates $(\gamma-1)A_1[3]=j_0^1(\ker(j_0^3))$. Thus $[P^3Q]$ first capitulates in layer 3, $[Q]$ and $[P^3]$ in layer 4, and $[P]$ in layer 5.
 
 There is a second check on the line. The frozen principal generators for $P^9,Q^3$ give ratios $\delta_i=\alpha_i/\tau(\alpha_i)$ under quadratic conjugation. If $P^{3a}Q^b$ capitulates in layer 3, then $\delta_1^a\delta_2^b$ is a cube times a norm-one unit. Raising to $3^8$ kills the 3-primary unit quotient of exponent 243. After allowing $3^9$th powers, one obtains a single exponent vector in the cyclotomic units. The three split primes give 81 simultaneous linear congruences for that vector. Only $(a,b)=(0,0),(1,1),(2,2)$ pass. This is a necessary condition, and the computed kernel order 3 makes it decisive here. The certificate identifies the class in the kernel via these checks. An explicit principal generator in the third layer is outside its scope.
+
+## Explicit principal generator (v1.2.0)
+
+The [three-file supplement](ideal-generator/README.md) gives and verifies an explicit generator of the extended ideal $P^3Q$ in the third cyclotomic layer. Its checker uses Python's standard library and exact integer arithmetic.
+
+```sh
+python3 -I -B -S ideal-generator/verify.py ideal-generator/candidate.json
+```
+
+The relative norm and trace identities certify the ideal equality without a class-group computation in degree 54. The tower and capitulation checks above remain available through their existing entry points.
