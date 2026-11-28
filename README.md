@@ -79,3 +79,11 @@ The [finite descent](finite-descent/README.md) checks the first two nontrivial k
 ```sh
 python3 -I -B -S finite-descent/verify.py --output "$(mktemp -d)"
 ```
+
+## Split-prime certificate size (v1.4.0)
+
+The [fixed-3-torsion supplement](probe-minimum/README.md) replays the same three primes and checks the effect of every block deletion. It proves the three-prime minimum when the same data must certify the unit exponent, and a two-prime existence result for the affine test given that exponent bound.
+
+```sh
+python3 -I -B -S probe-minimum/verify.py --output "$(mktemp -d)"
+```
