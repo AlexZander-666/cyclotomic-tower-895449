@@ -95,3 +95,11 @@ The [density supplement](probe-density/README.md) identifies the true Kummer gro
 ```sh
 python3 -I -B -S probe-density/verify.py --output "$(mktemp -d)"
 ```
+
+## Uniform finite-tower probe laws (v1.6.0)
+
+The [uniform supplement](uniform-probes/README.md) proves the common fixed-three-torsion criterion for every finite tower cutoff $N\ge3$ and precision $h\ge6$. It replays two explicit three-prime batches through layer 4 and checks the larger 27-class affine test at precision 9. The proof includes the passage from the nine three-torsion classes to all 27 classes at $h\ge7$ and the exact split-prime densities.
+
+```sh
+python3 -I -B -S uniform-probes/verify.py --output "$(mktemp -d)"
+```
