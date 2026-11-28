@@ -272,3 +272,17 @@ lattice, ideal extension, and nonintegral field-norm witness at 107.
 The [elementary supplement](elementary-norm-defect/README.md) verifies 24
 Minkowski norm equations and a short, oriented ideal generator using Python
 integers and rational arithmetic.
+
+## Two-prime cubic saturation at 107
+
+The [cubic-saturation certificate](cubic-saturation-107/README.md) recomputes
+exact cyclotomic norm identities and a five-row cubic-residue minor at two
+split rational primes. The two vertical norm relations explain why a single
+prime cannot suffice. Replay this finite supplement with Python's standard
+library.
+
+```sh
+cd cubic-saturation-107
+sha256sum -c SHA256SUMS
+python3 -I -B -S check.py
+```
