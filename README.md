@@ -103,3 +103,11 @@ The [uniform supplement](uniform-probes/README.md) proves the common fixed-three
 ```sh
 python3 -I -B -S uniform-probes/verify.py --output "$(mktemp -d)"
 ```
+
+## Explicit fourth-layer generator and kernel (v1.7.0)
+
+The [fourth-layer supplement](fourth-generator/README.md) verifies an explicit generator of $Q=(5,w-1)$ in layer 4 from its 162 coordinates. The exact norm and trace checker uses Python's standard library. Combining it with the third-layer generator and finite descent gives the full layer-4 capitulation kernel $\langle[P^3],[Q]\rangle$, of order 9.
+
+```sh
+python3 -I -B -S fourth-generator/verify.py --candidate fourth-generator/candidate.json
+```
