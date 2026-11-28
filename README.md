@@ -266,3 +266,9 @@ norm comparison for discriminant 895449.
 The [finite first-obstruction replay](first-unit-norm-defect/README.md)
 certifies the eligible prime prefix through 107 and verifies the unit norm
 lattice, ideal extension, and nonintegral field-norm witness at 107.
+
+## Elementary certificate at 107
+
+The [elementary supplement](elementary-norm-defect/README.md) verifies 24
+Minkowski norm equations and a short, oriented ideal generator using Python
+integers and rational arithmetic.
