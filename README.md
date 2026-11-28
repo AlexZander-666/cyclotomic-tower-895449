@@ -180,3 +180,10 @@ The [Tate descent supplement](tate-descent/README.md) computes the two Tate
 groups of the negative completed unit lattice and identifies them with the
 kernel and fixed-class cokernel of ordinary ideal extension. They first differ
 in the degree-81 extension from layer 0 to layer 4.
+
+## Integral universal norms
+
+The [universal-norm supplement](universal-norms/README.md) certifies the
+quadratic and sextic integral unit groups in PARI, checks their actual signed
+circular units and integral indices, and proves the exact five-layer norm
+stabilization threshold at every base.
