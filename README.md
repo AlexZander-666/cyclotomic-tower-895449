@@ -154,3 +154,11 @@ The [sextic fifth-layer supplement](sextic-fifth/README.md) adds the fifth-layer
 ```sh
 python3 -I -B -S sextic-fifth/verify.py --output "$(mktemp -d)"
 ```
+
+## Exact oriented cyclotomic units through layer six (v1.13.0)
+
+The [period-unit supplement](period-units/README.md) provides the complete integer Gauss pair for \(q=298483\) and exact oriented coordinates in layers 0 through 6. Its verifier checks the global integer polynomial identity, reconstructs the seven units, and independently recomputes all 2,916 original factor pairs at the three split primes in layers 5 and 6. The existing class-group and principal-generator certificates retain their stated ranges.
+
+~~~sh
+python3 -I -B -S period-units/verify.py --output "$(mktemp -d)"
+~~~

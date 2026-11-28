@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "release": "v1.13.0",
+  "q": 298483,
+  "discriminant": 895449,
+  "highest_layer": 6,
+  "gauss_norm_coefficient_count": 298483,
+  "uncompressed_pair_sha256": "6d9f7134628f1509a325e76765c6a9a2ea6cb7c533bf7456ea243255bcace878",
+  "uncompressed_public_orbit_sha256": "475c7ae02c651dd4d6478d3dbe6bbf0aeea695bfec697fd10200fa0bdd5134df",
+  "full_original_orbit_source_sha256": "d84c0e412aff055b00768535cb55bb0d81c02fe62b37292b73f602cbbc096ff2",
+  "coordinates": {
+    "n0": {
+      "uncompressed_sha256": "c94eafe1bee6017eb13cb1d47e67a9d6cec08e26af64ebdb6f06e994df4e2591",
+      "uncompressed_bytes": 4840
+    },
+    "n1": {
+      "uncompressed_sha256": "1ca5772e0b9b57db257de33e87082f7d269d7d354f574c38d97cb3d689973fc5",
+      "uncompressed_bytes": 7840
+    },
+    "n2": {
+      "uncompressed_sha256": "2dae4ee3d5b6d0d3e3baf9b28b51969b0de112f5f0f0150dae40cbc631eeedca",
+      "uncompressed_bytes": 18395
+    },
+    "n3": {
+      "uncompressed_sha256": "2697ed72c4249516a88fb19c557a09063d71c27f653aa10693b96e6faa836970",
+      "uncompressed_bytes": 73346
+    },
+    "n4": {
+      "uncompressed_sha256": "72d4397e331bd3b64be2b875771db60e7b11665d0c54728befea376ed6682b11",
+      "uncompressed_bytes": 300297
+    },
+    "n5": {
+      "uncompressed_sha256": "4a4015b67ed2885e2aaa413ff936d67080b0039cdfb71a0bd7bd5c3c3cf5ff8b",
+      "uncompressed_bytes": 1018184
+    },
+    "n6": {
+      "uncompressed_sha256": "f128cb99b35edf90d4c5a983e5b3d645106bf5b069d013f29d4cb70871f9b6a2",
+      "uncompressed_bytes": 3327241
+    }
+  },
+  "checked_research_receipt_sha256": {
+    "direct": "3a4b93d5aee6b235a7623bbe35b55010704fd1de3dfd454f142d0ce65a49e8e5",
+    "independent": "58e6dd42837eb67268f3f58a9d7946fbd222a2e77916dfab54a6900801a66ae4",
+    "joint": "8502bdaa2880af24a0f0f2e8b632f8d76aa3f6c9e8d6837167e859bd68f69caa",
+    "fresh": "1b3f7c6cca9a09e685a24ff511b1a47b1a9843a2379e79c48f92d79a063445fc"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "author": "Richard P. Brent",
+  "title": "On Computing Factors of Cyclotomic Polynomials",
+  "article": {
+    "journal": "Mathematics of Computation",
+    "year": 1993,
+    "volume": 61,
+    "issue": 203,
+    "pages": "131–149",
+    "doi": "10.1090/S0025-5718-1993-1205459-2",
+    "author_page": "https://maths-people.anu.edu.au/~brent/pub/pub135.html"
+  },
+  "author_manuscript": {
+    "url": "https://maths-people.anu.edu.au/~brent/pd/rpb135.pdf",
+    "sha256": "2f9ab278b4499db304b97e5bd82fe3c72f032f3a0dacb568ad50813b6eb1e26d",
+    "sections": [
+      "2.2",
+      "4.1",
+      "4.2"
+    ],
+    "equations": [
+      "(6)",
+      "(22)",
+      "(37)",
+      "(44)–(52)",
+      "(53)–(54)"
+    ]
+  },
+  "convention": "For q prime q=3 mod 4 and q>3, local reciprocal products F_+=-Gtilde and F_-=-G in Brent's notation, both with constant 1. A and B are minus Brent's monic-normalized A_q and B_q."
+}
