@@ -122,3 +122,11 @@ python3 -I -B -S fifth-generator/verify.py \
   --layer3 ideal-generator/candidate.json --layer4 fourth-generator/candidate.json \
   --candidate fifth-generator/candidate.json --output "$out/fifth.json"
 ```
+
+## All 729 named sextic ideal classes (v1.9.0)
+
+The [sextic filtration supplement](sextic-filtration/README.md) identifies the third-layer capitulation plane in the original sextic ideal basis. It uses two disjoint oriented prime batches and regenerates the [complete 729-class table](sextic-filtration/first-capitulation.csv).
+
+```sh
+python3 -I -B -S sextic-filtration/verify.py --output "$(mktemp -d)"
+```
