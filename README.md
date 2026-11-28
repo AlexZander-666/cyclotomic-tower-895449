@@ -311,3 +311,17 @@ cd degree-ten-unit-probes
 sha256sum -c SHA256SUMS
 python3 -I -B -S verify.py
 ```
+
+## Split-cube conductor prefix over Q(√2)
+
+The [split-cube conductor replay](split-cube-conductors/README.md) checks
+the four eligible cubic conductors through 241, using exact short
+generators and an explicit unit with the desired relative norm. It
+optionally replays both the certified ideal and signed-unit computations
+in PARI/GP.
+
+~~~sh
+cd split-cube-conductors
+sha256sum -c SHA256SUMS
+python3 -I -B -S verify.py
+~~~
