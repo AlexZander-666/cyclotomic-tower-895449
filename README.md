@@ -162,3 +162,7 @@ The [period-unit supplement](period-units/README.md) provides the complete integ
 ~~~sh
 python3 -I -B -S period-units/verify.py --output "$(mktemp -d)"
 ~~~
+
+## Complete sixth-layer sextic capitulation
+
+The [sixth-layer supplement](sextic-sixth/README.md) proves principalization of all 729 ordinary sextic classes and supplies generators for their standard representatives. Its 486 new classes have minimum generator degree 1458. The entry point replays the lower-layer certificates and checks the directed norm, trace and full HNF table.
