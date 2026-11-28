@@ -130,3 +130,11 @@ The [sextic filtration supplement](sextic-filtration/README.md) identifies the t
 ```sh
 python3 -I -B -S sextic-filtration/verify.py --output "$(mktemp -d)"
 ```
+
+## Explicit generators for the full sextic-to-third-layer kernel (v1.10.0)
+
+The [sextic generator supplement](sextic-generator/README.md) verifies a generator of $g_1^{18}g_3$ in the third layer. A second explicit generator and the independent second-layer exclusions identify the entire nine-class kernel from the sextic starting field, without using any stable class group order.
+
+```sh
+python3 -I -B -S sextic-generator/verify.py --output "$(mktemp -d)"
+```
