@@ -71,3 +71,11 @@ python3 -I -B -S ideal-generator/verify.py ideal-generator/candidate.json
 ```
 
 The relative norm and trace identities certify the ideal equality without a class-group computation in degree 54. The tower and capitulation checks above remain available through their existing entry points.
+
+## Finite descent with three split primes (v1.3.0)
+
+The [finite descent](finite-descent/README.md) checks the first two nontrivial kernel claims directly from the quadratic class group, three split primes, and the explicit third-layer generator. It recomputes the original products and all nine tests per layer, using only Python and PARI/GP.
+
+```sh
+python3 -I -B -S finite-descent/verify.py --output "$(mktemp -d)"
+```
