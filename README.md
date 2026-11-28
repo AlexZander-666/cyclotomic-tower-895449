@@ -187,3 +187,10 @@ The [universal-norm supplement](universal-norms/README.md) certifies the
 quadratic and sextic integral unit groups in PARI, checks their actual signed
 circular units and integral indices, and proves the exact five-layer norm
 stabilization threshold at every base.
+
+## Full integral unit norms
+
+The [full-unit supplement](full-unit-norms/README.md) gives the positive
+cyclotomic orbit, the index-four mixed quotient in the sextic integral
+lattice, and the resulting full-unit Tate groups. The verifier replays
+the unchanged v1.17.0 inputs before the two full-lattice calculations.

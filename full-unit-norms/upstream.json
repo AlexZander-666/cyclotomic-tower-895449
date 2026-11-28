@@ -1,0 +1,16 @@
+{
+  "archive_sha256": "e70803aba26fbbd1ea56be2c180cde736ef8bb8b635043716b06d05f8a743afa",
+  "commit": "fc1d3e7987774fd6373db1c899503c857fd97bca",
+  "source_sha256": {
+    "universal-norms/README.md": "4225a9acd81005e1bc538200e50e2e678e05e0106856e4df5fbcb2d7e87f714c",
+    "universal-norms/fields/layer0.gp": "76545100e90254e9911c41e41639223426640b2d648928b923c8c81db22a97f9",
+    "universal-norms/fields/layer1.gp": "9116c304dd5c503c4fa0c11fddf31fb8f9541b24306db3177f933f08c6b35d8e",
+    "universal-norms/independent/exponents.py": "60bce33c79b353c3516f2f32875d8cabbbd23e3ea1834afc70716317d3978734",
+    "universal-norms/independent/field.py": "959a1151be0989cc236917577cee64b713109f0e6db228958795ada53356e22b",
+    "universal-norms/independent/lattice.py": "da8331c579f32965e0fb5315517cebdffa14dc102c599e5a18135a3dd5eba7c9",
+    "universal-norms/independent/verify.py": "122922361def93e91b12ebd06c9b6f643abb9bb7f65b0398e0c4ef5e95dcfc5a",
+    "universal-norms/unit_lattice.gp": "bcfc63eb16c9224ae66d935494ae42434bd1ec9edb56dfa33447e88b2add3b23",
+    "universal-norms/verify.py": "02a9483270cd8a5c99b23942c1faaf18325bcdbb22000332ce7495c7fe1dcd35"
+  },
+  "tag": "v1.17.0"
+}
