@@ -1,0 +1,45 @@
+# Replaying the discriminant 895449 tower certificate
+
+This directory is a standalone arithmetic supplement. It contains the input for the ordinary quadratic and sextic class groups, three completely split primes, and the coordinates of one unit-root certificate. The verifier recomputes the finite arithmetic in the accompanying proof.
+
+## Run
+
+Use Python 3.10 or later, a C17 compiler supporting unsigned 128-bit arithmetic, PARI/GP, and MPFR development headers and library (version 4.2 or later). On Debian-based systems the packages are `python3`, `build-essential`, `pari-gp`, and `libmpfr-dev`. The frozen low-degree computation uses PARI/GP 2.15.4. There are no Python package dependencies.
+
+From this directory run
+
+```sh
+sha256sum -c SHA256SUMS
+python3 -I -B verify.py --output "$(mktemp -d)"
+```
+
+The output contains `receipt.json`, `weights.csv`, the recomputed prime rows, and the actual GP input and output. The quick run checks the frozen complete `bnfcertify` transcript for the two lowest fields. To recompute both class groups and their oriented ideal actions as well, use
+
+```sh
+python3 -I -B verify.py --rerun-classgroups --output "$(mktemp -d)"
+```
+
+The low-field calculation can take several minutes. Options `--gp`, `--cc`, `--include` and `--mpfr-lib` accept tool or header paths for non-default installations. Output must be in a fresh directory.
+
+## Data and checks
+
+- `data/low-layers.gp` builds the fields from $s^2=895449$ and $t_1^3-3t_1+1=0$. It uses `bnfcertify` and checks principal-ideal HNF identities for generators and their automorphic images. The raw successful transcript is `data/low-layers.txt`. The automorphism $\gamma$ fixes $s$ and sends $t_1$ to $t_1^4-4t_1^2+2$.
+- `data/parameters.json` gives the three primes and the residues $z,\mu$ of orders $q=298483$ and $3^9$. Primality, the root orders, the Gauss sum, and the original Legendre factor products are checked. Taking signed adjacent norms recovers levels 2 and 3 from level 4. The sign is $\chi_q(3)=-1$ since the product of the three conjugate factors replaces $z^a$ with $z^{3a}$.
+- From the shifted rows and $3^9 I$, the verifier computes integer lattice HNF and Smith forms. At level 4 the vector for $X^{27}-1$ belongs to the relation lattice. Rotation gives the same for all its translates. The local exponent 243 is strictly smaller than $3^9$, so the necessary local conditions bound the entire actual radical. The accompanying proof applies adjacent-layer control and Nakayama to obtain stability by level 3.
+- The level-3 relation lattice has index 59049. Sending its monomial generator to $e=(0,0,1)$ in the given three-generator oriented presentation respects every generating relation, and the orbit generates the target. With $T=\gamma-1$, the vectors $e,Te,T^2e$ are an additive basis of respective orders $243,27,9$, and $T^3e=-54e$. These relations give $(243,27T,9T^2,T^3+54)$.
+- The root candidate in `data/parameters.json` is a rational vector in the basis $1,t,\ldots,t^8,s,st,\ldots,st^8$, where $t=X+X^{-1}$ with $X=\zeta_{27}$. The orientation is $s=-(\sum_a\chi_q(a)z^a)(X^9-X^{-9})>0$ at the standard complex embedding. The verifier checks exact norm one and integrality of the candidate $R$, and bounds $\log_2(R^{243}/W^2)$ in $(-1/4,1/4)$ at one embedding of each reciprocal pair. Here $W=\prod_i\gamma^i(U)^{v_i}$ and $v=(-8,-44,82,73,118,-80,-89,37,1)$, with $U$ the ratio of the two Legendre products at $X$. The positive integral ratio has trace in $[18,369/20)$, so the trace is 18 and each reciprocal pair consists of ones. Therefore $R^{243}=W^2$ and $W/R^{121}$ is a 243rd root of $W$.
+- The root's orbit at level 3 has a three-element annihilator in the local dual. The nonzero kernel option has a cyclic order-27 $\gamma$-fixed subgroup in the quotient, whereas the certified ordinary class group at level zero is $C_3\oplus C_9$. The stable-layer comparison rules out this option. The program also checks the equivariant identification with the certified first-layer action.
+- To recover the candidate coordinates from the raw real embeddings, first isolate the positive 243rd roots of the conjugates of $W^2$. Pair these values with the eighteen integral elements of the rational basis above, enclose their trace sums to isolate integers, and invert the rational trace matrix. The verifier uses the supplied coordinates and proves their identity independently. It also rejects the modified candidate $R+1$ and a reversal of the residue-row orientation.
+
+The resulting class groups and unit-dual coinvariants have the following invariant factors.
+
+| Level | Ordinary class group, 3-primary part | Unit-dual coinvariants |
+|---|---|---|
+| 0 | 3, 9 | 27 |
+| 1 | 3, 9, 27 | 3, 3, 81 |
+| 2 | 9, 27, 81 | 9, 9, 243 |
+| 3 and higher | 9, 27, 243 | 9, 27, 243 |
+
+For the host with $q_1=298483$, $d=298583$, and $\mathrm{ex}=2$, the CSV lists all 74,620 positive odd weights up through 149239. The strict group's invariant factors are 3 and 27 on the 24,874 weights $j\equiv1\bmod3$, and 3 and 9 on the other 49,746 weights. The calculation uses the scalar $4^j$ on the contragredient module. It distinguishes ordinary class-group types, computed from duals of the $\omega_n$ kernels, from coinvariant types.
+
+The arithmetic supplement uses the control and stable-layer comparison from the accompanying proof. Those mathematical implications are separate from the finite replay. See [Kraft and Schoof, Sections 2–4](https://www.numdam.org/article/CM_1995__97_1-2_135_0.pdf) and [Mercuri, Paoluzi and Schoof, Section 2](https://reneschoof.github.io/MPSfinal.pdf).
