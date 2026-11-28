@@ -1,0 +1,10 @@
+{
+  "arithmetic_receipt_sha256": "9bc19471bb9549e03143b239bd5046ac555419c8260b9fc2ba4319522eacc34d",
+  "combined_receipt_sha256": "e89242eff63406beeabe3579c7a576b989d93ae4b3e3201927196ceef2c8a00c",
+  "independent_controls_sha256": "271e96693a5c67acfb4071f97fcb759f31c18b13772cdde28268d6a625c70bb2",
+  "pari_version": [
+    2,
+    15,
+    4
+  ]
+}

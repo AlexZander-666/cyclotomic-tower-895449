@@ -1,0 +1,72 @@
+{
+  "dyadic_primary": {
+    "primary_reduction_polynomial": "X^2+X+z",
+    "separable_for_all_z": true,
+    "split_z": [
+      0,
+      2,
+      4,
+      6
+    ],
+    "unramified_quadratic_z": [
+      1,
+      3,
+      5,
+      7
+    ]
+  },
+  "negative_controls": {
+    "diagonal": {
+      "R_plus_transpose": 0,
+      "gram": 1,
+      "identity_plus_gram": 0
+    },
+    "equal_pullbacks_alone": {
+      "pair_injective": true,
+      "ranks_of_maps": [
+        1,
+        1
+      ]
+    },
+    "non_self_dual_cyclic_order_seven": {
+      "R_bits": 105,
+      "R_plus_transpose_is_identity_on_both": true,
+      "R_zero_on_first_component": true,
+      "factor_bits": [
+        11,
+        13
+      ],
+      "transpose_bits": 23
+    }
+  },
+  "self_dual_components": [
+    {
+      "conductor": 3,
+      "degree": 2,
+      "irreducible": true,
+      "polynomial_low_to_high_bits": 7,
+      "self_dual": true
+    },
+    {
+      "conductor": 9,
+      "degree": 6,
+      "irreducible": true,
+      "polynomial_low_to_high_bits": 73,
+      "self_dual": true
+    },
+    {
+      "conductor": 27,
+      "degree": 18,
+      "irreducible": true,
+      "polynomial_low_to_high_bits": 262657,
+      "self_dual": true
+    },
+    {
+      "conductor": 81,
+      "degree": 54,
+      "irreducible": true,
+      "polynomial_low_to_high_bits": 18014398643699713,
+      "self_dual": true
+    }
+  ]
+}

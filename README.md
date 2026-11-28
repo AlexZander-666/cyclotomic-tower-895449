@@ -227,3 +227,10 @@ checks exact dyadic symbols, directed cubic generators and
 principality controls. It replays the 208 square-residue cases of
 a larger first-layer scan and gives the reciprocity argument for
 the uniform first-layer comparison.
+
+## Degree-nine Hilbert-symbol matrices
+
+The [degree-nine matrix supplement](degree-nine-hilbert/README.md)
+replays two directed finite reciprocity computations, checks the
+diagonal correction and verifies the rank on the missing
+character constituent at 379.
