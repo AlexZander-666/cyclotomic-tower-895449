@@ -43,3 +43,21 @@ The resulting class groups and unit-dual coinvariants have the following invaria
 For the host with $q_1=298483$, $d=298583$, and $\mathrm{ex}=2$, the CSV lists all 74,620 positive odd weights up through 149239. The strict group's invariant factors are 3 and 27 on the 24,874 weights $j\equiv1\bmod3$, and 3 and 9 on the other 49,746 weights. The calculation uses the scalar $4^j$ on the contragredient module. It distinguishes ordinary class-group types, computed from duals of the $\omega_n$ kernels, from coinvariant types.
 
 The arithmetic supplement uses the control and stable-layer comparison from the accompanying proof. Those mathematical implications are separate from the finite replay. See [Kraft and Schoof, Sections 2–4](https://www.numdam.org/article/CM_1995__97_1-2_135_0.pdf) and [Mercuri, Paoluzi and Schoof, Section 2](https://reneschoof.github.io/MPSfinal.pdf).
+
+## Ideal transfer and capitulation (v1.1.0)
+
+```sh
+python3 -I -B capitulation.py --output "$(mktemp -d)"
+```
+
+This entry point replays the tower certificate, then recomputes the extension and norm maps, their kernel and image types, and the first capitulation layers. It takes the same tool options as `verify.py`, including `--rerun-classgroups`. The main outputs are `receipt.json`, `first-capitulation.csv`, the underlying tower receipt, and the exact PARI input and output for the named ideal check.
+
+With $A$ the stable ordinary 3-class group and $\omega_i=\gamma^{3^i}-1$, the unique totally ramified prime above 3 gives the norm identifications $A_i=A/\omega_iA$. Extension from $i$ to $m$ is multiplication by $\sum_{k=0}^{3^{m-i}-1}\gamma^{k3^i}$ followed by projection to $A_m$. This is the norm-extension identity on ideals, evaluated on any lift to $A$. The verifier checks all 30 pairs with $0\le i\le3$ and $i\le m\le8$. For $i\ge3$ the norm is the identity, and extension is multiplication by $3^{m-i}$ on $C_9\oplus C_{27}\oplus C_{243}$. The CSV lists all 20,439 classes in the first three layers using the displayed residue coordinates.
+
+Put $w=(\sqrt{895449}-1)/2$, $P=(2,w)$ and $Q=(5,w-1)$. Their classes generate $A_0$, with respective orders 9 and 3. The named capitulation line is
+
+$$\ker(j_0^3)=\langle[P^3Q]\rangle.$$
+
+The verifier ties `data/low-bridge.gp` to the frozen ideal HNFs and algebraic embeddings, then recomputes the actual low-layer ideal extensions and norms with exact principal-ideal checks. In these coordinates $j_0^1(3,1)=(18,6,0)$, which generates $(\gamma-1)A_1[3]=j_0^1(\ker(j_0^3))$. Thus $[P^3Q]$ first capitulates in layer 3, $[Q]$ and $[P^3]$ in layer 4, and $[P]$ in layer 5.
+
+There is a second check on the line. The frozen principal generators for $P^9,Q^3$ give ratios $\delta_i=\alpha_i/\tau(\alpha_i)$ under quadratic conjugation. If $P^{3a}Q^b$ capitulates in layer 3, then $\delta_1^a\delta_2^b$ is a cube times a norm-one unit. Raising to $3^8$ kills the 3-primary unit quotient of exponent 243. After allowing $3^9$th powers, one obtains a single exponent vector in the cyclotomic units. The three split primes give 81 simultaneous linear congruences for that vector. Only $(a,b)=(0,0),(1,1),(2,2)$ pass. This is a necessary condition, and the computed kernel order 3 makes it decisive here. The certificate identifies the class in the kernel via these checks. An explicit principal generator in the third layer is outside its scope.
