@@ -364,3 +364,17 @@ cd squarefree-norm-poles
 sha256sum -c SHA256SUMS
 python3 -I -B -S verify.py --gp gp
 ~~~
+
+## Finite pole-height spectra
+
+The [Pareto solver](pole-height-spectra/README.md) computes the attainable
+tradeoff between the maximum pole order and the number of distinct
+poles. The bundled conductor-3457 case uses certified field data.
+Separate Jordan examples over F₃ and F₅ test the two algorithms on
+abstract modules.
+
+~~~sh
+cd pole-height-spectra
+sha256sum -c SHA256SUMS
+python3 -I -B -S verify.py
+~~~
