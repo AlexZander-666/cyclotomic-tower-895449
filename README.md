@@ -173,3 +173,10 @@ The [unit-saturation supplement](unit-saturation/README.md) gives the exact
 degree-54 unit that adjoins to the older second-layer orbit. It replays both
 oriented power identities, proves the two-orbit minimum for the stable
 59,049-element group, and computes the norm quotients to layer two.
+
+## Tate descent and ordinary ideal extension
+
+The [Tate descent supplement](tate-descent/README.md) computes the two Tate
+groups of the negative completed unit lattice and identifies them with the
+kernel and fixed-class cokernel of ordinary ideal extension. They first differ
+in the degree-81 extension from layer 0 to layer 4.
