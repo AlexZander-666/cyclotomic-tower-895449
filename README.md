@@ -286,3 +286,15 @@ cd cubic-saturation-107
 sha256sum -c SHA256SUMS
 python3 -I -B -S check.py
 ```
+
+## Sextic unit-probe counts
+
+The [sextic unit-probe supplement](sextic-unit-probe-counts/README.md) enumerates
+the complete rank distributions for two signed sextic modules and recomputes
+an explicit one-prime rank-five witness for discriminant 21.
+
+~~~sh
+cd sextic-unit-probe-counts
+sha256sum -c SHA256SUMS
+python3 -I -B -S verify.py
+~~~

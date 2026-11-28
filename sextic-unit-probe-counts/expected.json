@@ -1,0 +1,1018 @@
+{
+  "models": {
+    "index_three_vertical_norm": {
+      "minimum_successful_r": 2,
+      "module_blocks": [
+        [
+          1,
+          2
+        ],
+        [
+          -1,
+          2
+        ],
+        [
+          -1,
+          1
+        ]
+      ],
+      "one_functional_distinct_orbit_spans": 24,
+      "one_functional_orbit_length_counts": {
+        "1": 3,
+        "2": 24,
+        "3": 6,
+        "6": 210
+      },
+      "rank_counts_by_r": [
+        {
+          "best_rank": 0,
+          "best_rank_witness": [],
+          "r": 0,
+          "rank_counts": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "reachable_subspace_count": 1,
+          "success_fraction": [
+            0,
+            1
+          ]
+        },
+        {
+          "best_rank": 4,
+          "best_rank_witness": [
+            [
+              1,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "r": 1,
+          "rank_counts": [
+            1,
+            10,
+            40,
+            84,
+            108,
+            0
+          ],
+          "reachable_subspace_count": 24,
+          "success_fraction": [
+            0,
+            1
+          ]
+        },
+        {
+          "best_rank": 5,
+          "best_rank_witness": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "r": 2,
+          "rank_counts": [
+            1,
+            40,
+            592,
+            4848,
+            22464,
+            31104
+          ],
+          "reachable_subspace_count": 30,
+          "success_fraction": [
+            128,
+            243
+          ]
+        },
+        {
+          "best_rank": 5,
+          "best_rank_witness": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "r": 3,
+          "rank_counts": [
+            1,
+            130,
+            6136,
+            160836,
+            2354508,
+            11827296
+          ],
+          "reachable_subspace_count": 30,
+          "success_fraction": [
+            5408,
+            6561
+          ]
+        },
+        {
+          "best_rank": 5,
+          "best_rank_witness": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "r": 4,
+          "rank_counts": [
+            1,
+            400,
+            57760,
+            4633440,
+            206841600,
+            3275251200
+          ],
+          "reachable_subspace_count": 30,
+          "success_fraction": [
+            166400,
+            177147
+          ]
+        },
+        {
+          "best_rank": 5,
+          "best_rank_witness": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "r": 5,
+          "rank_counts": [
+            1,
+            1210,
+            527560,
+            127786164,
+            17205341868,
+            829954952640
+          ],
+          "reachable_subspace_count": 30,
+          "success_fraction": [
+            4685120,
+            4782969
+          ]
+        },
+        {
+          "best_rank": 5,
+          "best_rank_witness": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "r": 6,
+          "rank_counts": [
+            1,
+            3640,
+            4771312,
+            3474573648,
+            1405957984704,
+            204481694761344
+          ],
+          "reachable_subspace_count": 30,
+          "success_fraction": [
+            128256128,
+            129140163
+          ]
+        },
+        {
+          "best_rank": 5,
+          "best_rank_witness": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "r": 7,
+          "rank_counts": [
+            1,
+            10930,
+            43011736,
+            94033207716,
+            114216677920908,
+            49917234344848416
+          ],
+          "reachable_subspace_count": 30,
+          "success_fraction": [
+            3478817888,
+            3486784401
+          ]
+        },
+        {
+          "best_rank": 5,
+          "best_rank_witness": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "r": 8,
+          "rank_counts": [
+            1,
+            32800,
+            387315520,
+            2540875865280,
+            9260582803430400,
+            12148402334990284800
+          ],
+          "reachable_subspace_count": 30,
+          "success_fraction": [
+            94071449600,
+            94143178827
+          ]
+        }
+      ]
+    },
+    "surjective_vertical_norm": {
+      "minimum_successful_r": 1,
+      "module_blocks": [
+        [
+          1,
+          2
+        ],
+        [
+          -1,
+          3
+        ]
+      ],
+      "one_functional_distinct_orbit_spans": 12,
+      "one_functional_orbit_length_counts": {
+        "1": 3,
+        "2": 6,
+        "3": 6,
+        "6": 228
+      },
+      "rank_counts_by_r": [
+        {
+          "best_rank": 0,
+          "best_rank_witness": [],
+          "r": 0,
+          "rank_counts": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "reachable_subspace_count": 1,
+          "success_fraction": [
+            0,
+            1
+          ]
+        },
+        {
+          "best_rank": 5,
+          "best_rank_witness": [
+            [
+              1,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "r": 1,
+          "rank_counts": [
+            1,
+            4,
+            16,
+            42,
+            72,
+            108
+          ],
+          "reachable_subspace_count": 12,
+          "success_fraction": [
+            4,
+            9
+          ]
+        },
+        {
+          "best_rank": 5,
+          "best_rank_witness": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "r": 2,
+          "rank_counts": [
+            1,
+            16,
+            208,
+            1800,
+            10368,
+            46656
+          ],
+          "reachable_subspace_count": 12,
+          "success_fraction": [
+            64,
+            81
+          ]
+        },
+        {
+          "best_rank": 5,
+          "best_rank_witness": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "r": 3,
+          "rank_counts": [
+            1,
+            52,
+            2080,
+            55458,
+            985608,
+            13305708
+          ],
+          "reachable_subspace_count": 12,
+          "success_fraction": [
+            676,
+            729
+          ]
+        },
+        {
+          "best_rank": 5,
+          "best_rank_witness": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "r": 4,
+          "rank_counts": [
+            1,
+            160,
+            19360,
+            1561680,
+            83980800,
+            3401222400
+          ],
+          "reachable_subspace_count": 12,
+          "success_fraction": [
+            6400,
+            6561
+          ]
+        },
+        {
+          "best_rank": 5,
+          "best_rank_witness": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "r": 5,
+          "rank_counts": [
+            1,
+            484,
+            176176,
+            42751962,
+            6916291272,
+            840329389548
+          ],
+          "reachable_subspace_count": 12,
+          "success_fraction": [
+            58564,
+            59049
+          ]
+        },
+        {
+          "best_rank": 5,
+          "best_rank_witness": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "r": 6,
+          "rank_counts": [
+            1,
+            1456,
+            1591408,
+            1159605720,
+            563310453888,
+            205326660442176
+          ],
+          "reachable_subspace_count": 12,
+          "success_fraction": [
+            529984,
+            531441
+          ]
+        },
+        {
+          "best_rank": 5,
+          "best_rank_witness": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "r": 7,
+          "rank_counts": [
+            1,
+            4372,
+            14340160,
+            31357149138,
+            45711753063048,
+            49985801974442988
+          ],
+          "reachable_subspace_count": 12,
+          "success_fraction": [
+            4778596,
+            4782969
+          ]
+        },
+        {
+          "best_rank": 5,
+          "best_rank_witness": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "r": 8,
+          "rank_counts": [
+            1,
+            13120,
+            129113920,
+            847073388960,
+            3704910745651200,
+            12153959701108761600
+          ],
+          "reachable_subspace_count": 12,
+          "success_fraction": [
+            43033600,
+            43046721
+          ]
+        }
+      ]
+    }
+  },
+  "s7": {
+    "mu3": 107,
+    "p": 127,
+    "rank": 5,
+    "rows": [
+      {
+        "basis_residues": [
+          40,
+          13,
+          77,
+          75,
+          123
+        ],
+        "character": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "exponent": 1,
+        "r_signed_gauss": 23,
+        "t": 74
+      },
+      {
+        "basis_residues": [
+          13,
+          74,
+          75,
+          123,
+          77
+        ],
+        "character": [
+          1,
+          2,
+          1,
+          0,
+          0
+        ],
+        "exponent": 4,
+        "r_signed_gauss": 23,
+        "t": 40
+      },
+      {
+        "basis_residues": [
+          74,
+          40,
+          123,
+          77,
+          75
+        ],
+        "character": [
+          2,
+          0,
+          0,
+          0,
+          1
+        ],
+        "exponent": 16,
+        "r_signed_gauss": 23,
+        "t": 13
+      },
+      {
+        "basis_residues": [
+          40,
+          13,
+          116,
+          51,
+          108
+        ],
+        "character": [
+          0,
+          1,
+          2,
+          0,
+          0
+        ],
+        "exponent": 10,
+        "r_signed_gauss": 104,
+        "t": 74
+      },
+      {
+        "basis_residues": [
+          13,
+          74,
+          51,
+          108,
+          116
+        ],
+        "character": [
+          1,
+          2,
+          0,
+          0,
+          2
+        ],
+        "exponent": 40,
+        "r_signed_gauss": 104,
+        "t": 40
+      },
+      {
+        "basis_residues": [
+          74,
+          40,
+          108,
+          116,
+          51
+        ],
+        "character": [
+          2,
+          0,
+          0,
+          2,
+          0
+        ],
+        "exponent": 160,
+        "r_signed_gauss": 104,
+        "t": 13
+      }
+    ],
+    "zeta_m": 9
+  }
+}
